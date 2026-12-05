@@ -1,758 +1,257 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>4Gods.com | One World. Many Beliefs. | Faith, Hope, Wisdom & Humanity</title>
+<title>4Gods.com | Many Beliefs. One Humanity.</title>
 
-<meta name="description" content="Explore faith, spirituality, world religions, daily prayers, sacred scriptures, meditation, gratitude, kindness and spiritual inspiration at 4Gods.com.">
-
-<meta name="keywords" content="4Gods, God, faith, spirituality, religion, prayer, daily prayers, meditation, Christianity, Judaism, Islam, Hinduism, Buddhism, spiritual alarm, inspiration, gratitude, world religions">
-
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#091326">
+<meta name="description" content="Explore Hinduism, Buddhism, world religions, daily reflections, meditation and sacred places in English and Hindi.">
 
 <link rel="canonical" href="https://4gods.com/">
 
-<meta property="og:title" content="4Gods.com - One World. Many Beliefs.">
-<meta property="og:description" content="Discover faith. Explore spirituality. Find inspiration. Make a difference.">
+<meta property="og:title" content="4Gods.com — Many Beliefs. One Humanity.">
+<meta property="og:description" content="Discover spiritual traditions and timeless wisdom.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://4gods.com/">
-
-<meta name="twitter:card" content="summary_large_image">
-
-<script type="application/ld+json">
-{
-"@context":"https://schema.org",
-"@type":"WebSite",
-"name":"4Gods.com",
-"url":"https://4gods.com/",
-"description":"An independent global spiritual and religious discovery website.",
-"inLanguage":"en"
-}
-</script>
 
 <style>
 
-:root{
---navy:#091326;
---navy2:#101e35;
---navy3:#192b45;
---gold:#d9b76b;
---goldlight:#f8dfa1;
---ivory:#fff9ec;
---white:#ffffff;
---text:#f4f1e9;
---muted:#c1cad8;
---border:#3a465c;
---shadow:0 10px 35px rgba(0,0,0,.22);
+* {
+    box-sizing: border-box;
 }
 
-*{box-sizing:border-box}
-
-html{
-scroll-behavior:smooth;
-scroll-padding-top:100px;
-}
-
-body{
-margin:0;
-background:var(--navy);
-color:var(--text);
-font-family:Arial,Helvetica,sans-serif;
-font-size:17px;
-line-height:1.7;
-}
-
-body.large-text{font-size:21px}
-
-body.high-contrast{
---navy:#000;
---navy2:#080808;
---navy3:#111;
---text:#fff;
---muted:#fff;
---gold:#ffe077;
---goldlight:#fff0a5;
---border:#aaa;
-}
-
-a{
-color:var(--goldlight);
-text-decoration:none;
-}
-
-a:hover{text-decoration:underline}
-
-button,input,select,textarea{font:inherit}
-
-button{cursor:pointer}
-
-button:focus-visible,
-a:focus-visible,
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible{
-outline:3px solid #fff0a5;
-outline-offset:4px;
-}
-
-h1,h2,h3,h4{
-line-height:1.25;
-margin-top:0;
-}
-
-h1,h2,h3{
-font-family:Georgia,"Times New Roman",serif;
-}
-
-h2{
-font-size:clamp(2rem,4vw,3rem);
-color:var(--goldlight);
-}
-
-h3{
-font-size:1.5rem;
-color:var(--goldlight);
-margin-bottom:12px;
-}
-
-p{margin:0 0 16px}
-
-.skip{
-position:absolute;
-left:-9999px;
-}
-
-.skip:focus{
-left:10px;
-top:10px;
-background:white;
-color:black;
-padding:15px;
-z-index:9999;
-}
-
-.topbar{
-background:#050b15;
-border-bottom:1px solid #d9b76b40;
-padding:10px 4%;
-display:flex;
-align-items:center;
-justify-content:center;
-gap:25px;
-flex-wrap:wrap;
-font-size:.85em;
-color:var(--goldlight);
-}
-
-.accessibility{
-display:flex;
-gap:8px;
-}
-
-.accessibility button{
-background:transparent;
-color:var(--goldlight);
-border:1px solid var(--gold);
-border-radius:6px;
-padding:4px 10px;
-}
-
-nav{
-position:sticky;
-top:0;
-z-index:1000;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:20px;
-background:#091326f5;
-border-bottom:1px solid #d9b76b50;
-padding:16px 5%;
-}
-
-.logo{
-font-family:Georgia,serif;
-font-size:2rem;
-font-weight:bold;
-color:var(--goldlight);
-white-space:nowrap;
-}
-
-.logo span{color:white}
-
-.navlinks{
-display:flex;
-gap:20px;
-flex-wrap:wrap;
-}
-
-.navlinks a{
-font-size:.82em;
-font-weight:bold;
-color:var(--text);
-}
-
-.menu-button{display:none}
-
-.hero{
-min-height:650px;
-position:relative;
-overflow:hidden;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:70px 20px;
-background:
-radial-gradient(ellipse at 50% 10%,#e9c98245,transparent 45%),
-linear-gradient(180deg,#09132633,#091326e8),
-url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=85")
-center/cover no-repeat,
-#091326;
-}
-
-.hero-content{
-position:relative;
-z-index:2;
-max-width:1000px;
-}
-
-.hero-symbol{
-font-size:3.5rem;
-color:var(--goldlight);
-text-shadow:0 0 40px #ffe6a1;
-}
-
-.hero h1{
-font-size:clamp(4rem,10vw,8rem);
-letter-spacing:3px;
-margin:10px 0;
-color:var(--goldlight);
-text-shadow:0 4px 25px #0008;
-}
-
-.hero h1 span{color:white}
-
-.hero h2{
-color:white;
-font-size:clamp(1.8rem,4vw,3.2rem);
-margin:10px 0 20px;
-}
-
-.hero p{
-max-width:800px;
-margin:15px auto;
-font-size:1.15em;
-}
-
-.hero-tagline{
-color:var(--goldlight);
-letter-spacing:3px;
-font-weight:bold;
-}
-
-.gold-line{
-width:150px;
-height:2px;
-margin:25px auto;
-background:linear-gradient(90deg,transparent,var(--goldlight),transparent);
-}
-
-.btn{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-gap:8px;
-padding:12px 20px;
-border:1px solid var(--gold);
-border-radius:7px;
-background:linear-gradient(135deg,#f8dfa1,#d9b76b);
-color:#101827;
-font-weight:bold;
-text-align:center;
-line-height:1.4;
-}
-
-.btn:hover{
-filter:brightness(1.08);
-text-decoration:none;
-}
-
-.btn.outline{
-background:transparent;
-color:var(--goldlight);
-}
-
-.btn.small{
-font-size:.85em;
-padding:8px 13px;
-}
-
-.hero .btn{
-margin:8px 4px;
-padding:16px 25px;
-}
-
-section{padding:65px 5%}
-
-.container{
-max-width:1250px;
-margin:auto;
-}
-
-.section-title{
-text-align:center;
-max-width:850px;
-margin:0 auto 35px;
-}
-
-.section-title h2{margin-bottom:12px}
-
-.section-title p{color:var(--muted)}
-
-.eyebrow{
-font-size:.78em;
-letter-spacing:3px;
-font-weight:bold;
-color:var(--gold);
-text-transform:uppercase;
-margin-bottom:12px;
-}
-
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(245px,1fr));
-gap:20px;
-}
-
-.grid.two{
-grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
-}
-
-.card{
-background:linear-gradient(145deg,var(--navy2),var(--navy3));
-border:1px solid var(--border);
-border-radius:14px;
-padding:25px;
-box-shadow:var(--shadow);
-min-width:0;
-}
-
-.card p{color:var(--muted)}
-
-.card .icon{
-font-size:2.5rem;
-margin-bottom:12px;
-}
-
-.card .actions{
-display:flex;
-gap:10px;
-flex-wrap:wrap;
-margin-top:15px;
-}
-
-.card .actions .btn{flex:1}
-
-.alternate{background:#0d192c}
-
-body.high-contrast .alternate{background:#050505}
-
-.light-section{
-background:var(--ivory);
-color:#17243a;
-}
-
-.light-section h2,
-.light-section h3{
-color:#243550;
-}
-
-.light-section .section-title p{
-color:#48546a;
-}
-
-.light-section .eyebrow{
-color:#84601c;
-}
-
-.quick-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
-gap:13px;
-}
-
-.quick{
-background:var(--navy2);
-border:1px solid #d9b76b50;
-border-radius:12px;
-padding:22px 10px;
-text-align:center;
-color:var(--goldlight);
-font-weight:bold;
-}
-
-.quick span{
-display:block;
-font-size:2rem;
-margin-bottom:10px;
-}
-
-.quick:hover{
-background:var(--navy3);
-text-decoration:none;
-border-color:var(--goldlight);
-}
-
-.inspiration-box{
-max-width:1000px;
-margin:auto;
-padding:45px 30px;
-border:1px solid var(--gold);
-border-radius:16px;
-background:linear-gradient(145deg,#172943,#0d192c);
-text-align:center;
-box-shadow:0 0 40px #d9b76b10;
-}
-
-.quote-mark{
-font-family:Georgia,serif;
-font-size:5rem;
-color:var(--gold);
-line-height:.8;
-}
-
-.quote-text{
-font-family:Georgia,serif;
-font-size:clamp(1.6rem,3.5vw,2.5rem);
-line-height:1.5;
-color:var(--ivory);
-margin:20px auto;
-}
-
-.quote-source{
-color:var(--goldlight);
-font-size:.9em;
-letter-spacing:1px;
-}
-
-.center{text-align:center}
-
-.muted{color:var(--muted)}
-
-.notice{
-background:#d9b76b12;
-border:1px solid #d9b76b60;
-border-radius:10px;
-padding:16px;
-margin:20px 0;
-color:var(--text);
-font-size:.9em;
-}
-
-.toolbar{
-display:flex;
-gap:12px;
-flex-wrap:wrap;
-margin-bottom:25px;
-}
-
-.toolbar input{
-flex:2;
-min-width:180px;
-}
-
-.toolbar select{
-flex:1;
-min-width:150px;
-}
-
-label{
-display:block;
-font-weight:bold;
-color:var(--goldlight);
-margin-bottom:7px;
+html {
+    scroll-behavior: smooth;
 }
 
-input,select,textarea{
-width:100%;
-background:#081222;
-color:white;
-border:1px solid #64718a;
-border-radius:8px;
-padding:12px;
+body {
+    margin: 0;
+    background: #faf5e9;
+    color: #183a3b;
+    font: 18px/1.65 system-ui, sans-serif;
 }
 
-input::placeholder,textarea::placeholder{
-color:#aab6c8;
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    line-height: 1.2;
 }
 
-input[type=date],input[type=time]{
-color-scheme:dark;
+h1 {
+    font-size: clamp(42px, 7vw, 88px);
+    margin: 15px 0;
 }
 
-.field{margin-bottom:16px}
-
-.field-row{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:12px;
-}
-
-.religion-symbol{
-font-size:3.5rem;
-color:var(--goldlight);
-line-height:1.4;
-}
-
-.resource-list{
-display:grid;
-gap:10px;
+h2 {
+    font-size: 36px;
 }
 
-.resource-link{
-display:block;
-background:#081222;
-border:1px solid var(--border);
-border-radius:8px;
-padding:12px 15px;
-color:var(--goldlight);
-font-weight:bold;
+a {
+    color: inherit;
 }
 
-.resource-link:hover{
-background:#243650;
-text-decoration:none;
+header {
+    background: #123638;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    padding: 12px 5%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
 }
 
-.prayer-text{
-font-family:Georgia,serif;
-font-size:1.15em;
-line-height:1.9;
-color:var(--ivory);
+header strong {
+    font: bold 32px Georgia;
+    color: #f4d18a;
 }
 
-.saved-list{
-max-height:450px;
-overflow:auto;
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    flex: 1;
 }
 
-.saved-entry{
-background:#091326;
-border:1px solid var(--border);
-border-radius:10px;
-padding:16px;
-margin:12px 0;
-overflow-wrap:anywhere;
+nav a {
+    text-decoration: none;
 }
 
-.saved-entry small{
-display:block;
-color:var(--gold);
-margin-bottom:8px;
+button, select, input {
+    font: inherit;
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: 1px solid #a78951;
 }
 
-.saved-entry p{
-white-space:pre-wrap;
-color:var(--text);
+button, .cta {
+    background: #eac47c;
+    color: #173638;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
 }
 
-.breath-area{
-display:flex;
-align-items:center;
-justify-content:center;
-min-height:270px;
+button:hover, .cta:hover {
+    background: #ffe2a5;
 }
 
-.breath-circle{
-width:155px;
-height:155px;
-border-radius:50%;
-background:radial-gradient(circle,#f8dfa1,#c5a057);
-box-shadow:0 0 55px #d9b76b55;
-display:flex;
-align-items:center;
-justify-content:center;
-color:#091326;
-font-weight:bold;
-text-align:center;
-transition:transform 4s ease-in-out;
+:focus-visible {
+    outline: 3px solid #e18a26;
+    outline-offset: 4px;
 }
 
-.breath-circle.expand{
-transform:scale(1.4);
+.hero {
+    min-height: 560px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: white;
+    padding: 70px 6%;
+    background:
+        linear-gradient(110deg, #092c34df, #163d3b88),
+        url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85')
+        center/cover;
 }
 
-.timer{
-font-size:2.5rem;
-font-weight:bold;
-color:var(--goldlight);
-margin:10px 0;
+.hero p {
+    max-width: 720px;
+    margin: 20px auto;
 }
 
-.alarm-display{
-font-size:2rem;
-color:var(--goldlight);
-font-weight:bold;
-margin:15px 0;
+.eyebrow {
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #eac47c;
+    font-size: 14px;
 }
 
-.memorial{
-text-align:center;
-background:radial-gradient(ellipse at top,#d9b76b15,transparent 65%),var(--navy2);
+.wrap {
+    max-width: 1240px;
+    margin: auto;
+    padding: 48px 24px;
 }
 
-.candle{
-font-size:3rem;
-filter:drop-shadow(0 0 12px #eecb7b);
+section {
+    scroll-margin-top: 120px;
 }
 
-.kindness-box{
-border:1px solid var(--gold);
-padding:30px;
-border-radius:14px;
-text-align:center;
-background:var(--navy2);
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 22px;
 }
 
-.kindness-box h3{
-font-size:1.8rem;
+.card {
+    background: white;
+    border: 1px solid #e6dac4;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px #1736380b;
 }
 
-.banner{
-padding:55px 20px;
-text-align:center;
-background:
-radial-gradient(ellipse at top,#d9b76b25,transparent 70%),
-#101e35;
-border-top:1px solid #d9b76b50;
-border-bottom:1px solid #d9b76b50;
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background: #e3c994;
 }
 
-.banner p{
-max-width:800px;
-margin:15px auto;
+.card .art {
+    height: 220px;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle, #f6dda4, #315f5d);
+    color: #fff;
+    font-size: 80px;
 }
 
-footer{
-background:#050b15;
-border-top:1px solid #d9b76b50;
-text-align:center;
-padding:45px 5%;
+.content {
+    padding: 24px;
 }
 
-footer .logo{
-font-size:2.6rem;
+.content h3 {
+    margin-top: 0;
+    font-size: 26px;
 }
 
-.footer-links{
-display:flex;
-justify-content:center;
-gap:20px;
-flex-wrap:wrap;
-margin:22px 0;
+.dark {
+    background: #123638;
+    color: white;
 }
 
-footer small{
-display:block;
-color:var(--muted);
-max-width:900px;
-margin:8px auto;
+.center {
+    text-align: center;
 }
 
-dialog{
-background:var(--navy2);
-color:var(--text);
-border:1px solid var(--gold);
-border-radius:14px;
-padding:28px;
-width:min(740px,92vw);
-max-height:85vh;
-overflow:auto;
+.search {
+    width: 100%;
+    margin-bottom: 22px;
+    background: white;
 }
 
-dialog::backdrop{
-background:#000b;
+.timer {
+    font-size: 64px;
+    font-variant-numeric: tabular-nums;
+    color: #f4d18a;
 }
-
-.dialog-close{float:right}
 
-.hidden{display:none!important}
-
-#backTop{
-position:fixed;
-bottom:20px;
-right:20px;
-width:45px;
-height:45px;
-border-radius:50%;
-background:var(--gold);
-color:#091326;
-font-weight:bold;
-font-size:1.4rem;
-border:1px solid white;
-z-index:999;
+.mandala {
+    width: 110px;
+    height: 110px;
+    margin: auto;
+    animation: breath 8s infinite ease-in-out;
 }
-
-@media(max-width:1000px){
-
-.menu-button{display:inline-flex}
 
-.navlinks{
-display:none;
-position:absolute;
-top:100%;
-left:0;
-right:0;
-background:var(--navy);
-padding:20px;
-border-bottom:1px solid var(--gold);
+@keyframes breath {
+    50% {
+        transform: scale(1.15);
+    }
 }
 
-.navlinks.open{
-display:grid;
-grid-template-columns:1fr 1fr;
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
 }
 
-.navlinks a{padding:8px}
-
+footer {
+    padding: 35px 6%;
+    background: #09292c;
+    color: #eee;
 }
-
-@media(max-width:650px){
-
-section{padding:42px 4%}
-
-.hero{min-height:560px}
 
-.hero h1{letter-spacing:0}
-
-.grid.two{grid-template-columns:1fr}
-
-.quick-grid{
-grid-template-columns:repeat(2,1fr);
+small {
+    display: block;
 }
 
-.field-row{grid-template-columns:1fr}
-
-.card{padding:20px}
-
-.topbar{
-gap:10px;
-font-size:.8em;
+[hidden] {
+    display: none !important;
 }
 
-.inspiration-box{padding:30px 20px}
+@media (max-width: 600px) {
 
-}
+    header {
+        position: static;
+    }
 
-@media(prefers-reduced-motion:reduce){
+    nav {
+        font-size: 15px;
+    }
 
-html{scroll-behavior:auto}
+    .hero {
+        min-height: 480px;
+    }
 
-.breath-circle{transition:none}
+    h2 {
+        font-size: 30px;
+    }
 
 }
 
@@ -761,939 +260,232 @@ html{scroll-behavior:auto}
 
 <body>
 
-<a class="skip" href="#main">Skip to main content</a>
+<header>
 
-<div class="topbar">
+    <strong>4Gods.com</strong>
 
-<span>✦ FAITH • HOPE • WISDOM • HUMANITY ✦</span>
+    <nav>
 
-<span id="todayDate"></span>
+        <a href="#explore"
+           data-en="Explore"
+           data-hi="खोजें">
+           Explore
+        </a>
 
-<div class="accessibility">
-<button id="textToggle" aria-pressed="false">A+ Text</button>
-<button id="contrastToggle" aria-pressed="false">Contrast</button>
-</div>
+        <a href="#daily"
+           data-en="Daily wisdom"
+           data-hi="दैनिक प्रेरणा">
+           Daily wisdom
+        </a>
 
-</div>
+        <a href="#meditate"
+           data-en="Meditation"
+           data-hi="ध्यान">
+           Meditation
+        </a>
 
-<nav aria-label="Main navigation">
+        <a href="#festivals"
+           data-en="Festivals"
+           data-hi="त्योहार">
+           Festivals
+        </a>
 
-<a class="logo" href="#">4GODS<span>.COM</span></a>
+    </nav>
 
-<button class="btn small menu-button" id="menuButton" aria-expanded="false">☰ Menu</button>
-
-<div class="navlinks" id="navigation">
-<a href="#inspiration">INSPIRATION</a>
-<a href="#religions">WORLD RELIGIONS</a>
-<a href="#prayers">PRAYERS</a>
-<a href="#library">LIBRARY</a>
-<a href="#meditation">MEDITATION</a>
-<a href="#journal">MY JOURNAL</a>
-<a href="#kindness">KINDNESS</a>
-<a href="#contact">CONTACT</a>
-</div>
-
-</nav>
-
-<header class="hero">
-
-<div class="hero-content">
-
-<div class="hero-symbol" aria-hidden="true">✧</div>
-
-<div class="eyebrow">A GLOBAL DESTINATION FOR SPIRITUAL DISCOVERY</div>
-
-<h1>4GODS<span>.COM</span></h1>
-
-<h2>One World. Many Beliefs.</h2>
-
-<div class="gold-line"></div>
-
-<p class="hero-tagline">FAITH • HOPE • WISDOM • HUMANITY</p>
-
-<p>Discover faith. Explore spirituality. Find inspiration. Make a difference.</p>
-
-<p>A welcoming place for people of every faith, tradition and spiritual journey.</p>
-
-<a class="btn" href="#inspiration">Discover Today's Inspiration</a>
-
-<a class="btn outline" href="#religions">Explore World Religions</a>
-
-</div>
+    <select id="language" aria-label="Language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+    </select>
 
 </header>
 
-<main id="main">
+<main>
 
-<section id="inspiration">
+<section class="hero">
 
-<div class="container">
+    <div>
 
-<div class="section-title">
-<div class="eyebrow">A Moment of Reflection</div>
-<h2>Today's Inspiration</h2>
-<p>A new reflection for every day of your journey.</p>
-</div>
+        <div class="eyebrow"
+             data-en="A world of spiritual discovery"
+             data-hi="आध्यात्मिक खोज की दुनिया">
+             A world of spiritual discovery
+        </div>
 
-<div class="inspiration-box">
+        <h1 data-en="Many Beliefs. One Humanity."
+            data-hi="अनेक आस्थाएँ। एक मानवता।">
+            Many Beliefs. One Humanity.
+        </h1>
 
-<div class="quote-mark">“</div>
+        <p data-en="Explore sacred traditions, timeless wisdom and paths to inner peace. Rooted in respect for India and open to every belief."
+           data-hi="पवित्र परंपराओं, शाश्वत ज्ञान और आंतरिक शांति के मार्गों को जानें। भारत की परंपराओं का सम्मान और सभी आस्थाओं का स्वागत।">
+           Explore sacred traditions, timeless wisdom and paths to inner peace. Rooted in respect for India and open to every belief.
+        </p>
 
-<div class="quote-text" id="dailyQuote"></div>
+        <a class="cta"
+           href="#explore"
+           data-en="Begin your journey"
+           data-hi="अपनी यात्रा शुरू करें">
+           Begin your journey
+        </a>
 
-<p class="quote-source" id="quoteSource"></p>
-
-<div class="gold-line"></div>
-
-<p id="dailyReflection"></p>
-
-<button class="btn" id="anotherQuote">Another Reflection</button>
-
-<button class="btn outline" id="shareQuote">Share Inspiration</button>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="alternate" id="explore">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Your Spiritual Journey</div>
-<h2>Explore 4Gods.com</h2>
-<p>Discover resources for reflection, education, compassion and personal growth.</p>
-</div>
-
-<div class="quick-grid">
-
-<a class="quick" href="#inspiration"><span>✨</span>Daily Inspiration</a>
-
-<a class="quick" href="#religions"><span>🌎</span>World Religions</a>
-
-<a class="quick" href="#prayers"><span>🙏</span>Daily Prayers</a>
-
-<a class="quick" href="#library"><span>📖</span>Sacred Scriptures</a>
-
-<a class="quick" href="#guidance"><span>🕊️</span>Spiritual Reflections</a>
-
-<a class="quick" href="#alarm"><span>⏰</span>Spiritual Alarm</a>
-
-<a class="quick" href="#meditation"><span>🧘</span>Meditation</a>
-
-<a class="quick" href="#journal"><span>📝</span>Gratitude Journal</a>
-
-<a class="quick" href="#prayer-journal"><span>🤍</span>Prayer Journal</a>
-
-<a class="quick" href="#worship"><span>⛪</span>Places of Worship</a>
-
-<a class="quick" href="#calendar"><span>📅</span>Religious Calendar</a>
-
-<a class="quick" href="#music"><span>🎵</span>Spiritual Music</a>
-
-<a class="quick" href="#broadcasts"><span>📺</span>Worship Broadcasts</a>
-
-<a class="quick" href="#kindness"><span>❤️</span>Acts of Kindness</a>
-
-<a class="quick" href="#charities"><span>🤝</span>Helping Humanity</a>
-
-<a class="quick" href="#memorial"><span>🕯️</span>Memorial Garden</a>
-
-</div>
-
-</div>
+    </div>
 
 </section>
 
-<section id="religions">
+<section id="daily" class="wrap center">
 
-<div class="container">
+    <div class="eyebrow"
+         style="color:#82601d"
+         id="today">
+    </div>
 
-<div class="section-title">
-<div class="eyebrow">Understanding Our World</div>
-<h2>World Religions & Philosophies</h2>
-<p>Explore the beliefs, traditions and teachings that have shaped human civilization.</p>
-</div>
+    <h2 data-en="Daily reflection"
+        data-hi="दैनिक चिंतन">
+        Daily reflection
+    </h2>
 
-<div class="toolbar">
+    <p id="reflection"
+       style="font:italic 30px Georgia">
+    </p>
 
-<input id="religionSearch" type="search" placeholder="Search religions, beliefs or traditions..." aria-label="Search religions">
+    <small
+        data-en="Original reflection from 4Gods.com, not a scripture quotation."
+        data-hi="4Gods.com का मौलिक चिंतन, शास्त्र का उद्धरण नहीं।">
+        Original reflection from 4Gods.com, not a scripture quotation.
+    </small>
 
-<button class="btn" id="resetReligions">Show All</button>
+    <p>
 
-</div>
+        <button id="share"
+                data-en="Share today's reflection"
+                data-hi="आज का चिंतन साझा करें">
+                Share today's reflection
+        </button>
 
-<div class="grid" id="religionGrid"></div>
+    </p>
 
-<div class="notice">
-
-4Gods.com presents religious and philosophical traditions for educational purposes. Each tradition contains diverse communities, interpretations and practices. No brief description can represent every believer.
-
-</div>
-
-</div>
-
-</section>
-
-<section id="prayers" class="alternate">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Faith and Reflection</div>
-<h2>Daily Prayers</h2>
-<p>Original, optional prayers and reflections for different moments of the day.</p>
-</div>
-
-<div class="grid">
-
-<article class="card">
-
-<div class="icon">🌅</div>
-
-<h3>Morning Prayer</h3>
-
-<p class="prayer-text">
-May this new day bring wisdom to my thoughts, kindness to my words and compassion to my actions. May I recognize the opportunities before me and use them to bring goodness into the world.
-</p>
-
-<button class="btn small" data-copy-prayer="morning">Copy Prayer</button>
-
-</article>
-
-<article class="card">
-
-<div class="icon">☀️</div>
-
-<h3>Afternoon Prayer</h3>
-
-<p class="prayer-text">
-May I find patience in difficulty, strength in uncertainty and gratitude in ordinary moments. May my actions reflect the goodness I hope to see in others.
-</p>
-
-<button class="btn small" data-copy-prayer="afternoon">Copy Prayer</button>
-
-</article>
-
-<article class="card">
-
-<div class="icon">🌙</div>
-
-<h3>Evening Prayer</h3>
-
-<p class="prayer-text">
-As this day comes to an end, may I release its worries, learn from its lessons and give thanks for its blessings. May tomorrow bring renewed hope and opportunities for kindness.
-</p>
-
-<button class="btn small" data-copy-prayer="evening">Copy Prayer</button>
-
-</article>
-
-<article class="card">
-
-<div class="icon">🕊️</div>
-
-<h3>Prayer for Peace</h3>
-
-<p class="prayer-text">
-May those who suffer find comfort. May those who are lonely find companionship. May understanding overcome hatred, compassion overcome indifference and peace find a home in every heart.
-</p>
-
-<button class="btn small" data-copy-prayer="peace">Copy Prayer</button>
-
-</article>
-
-<article class="card">
-
-<div class="icon">❤️</div>
-
-<h3>Prayer for Loved Ones</h3>
-
-<p class="prayer-text">
-May those I love find strength, comfort and happiness. May they be surrounded by kindness, supported through difficulty and reminded that their lives have meaning.
-</p>
-
-<button class="btn small" data-copy-prayer="loved">Copy Prayer</button>
-
-</article>
-
-<article class="card">
-
-<div class="icon">✨</div>
-
-<h3>Prayer of Gratitude</h3>
-
-<p class="prayer-text">
-May I never overlook the simple blessings of life. May gratitude guide my thoughts and generosity guide my actions. May I appreciate what I have while helping those who have less.
-</p>
-
-<button class="btn small" data-copy-prayer="gratitude">Copy Prayer</button>
-
-</article>
-
-</div>
-
-</div>
+    <div id="status" role="status"></div>
 
 </section>
 
-<section id="library">
+<section id="explore" class="wrap">
 
-<div class="container">
+    <h2 data-en="Explore the world's traditions"
+        data-hi="विश्व की परंपराएँ जानें">
+        Explore the world's traditions
+    </h2>
 
-<div class="section-title">
-<div class="eyebrow">Wisdom Through the Ages</div>
-<h2>Sacred Scriptures & Spiritual Library</h2>
-<p>Explore religious texts, historical writings and educational resources from established sources.</p>
-</div>
+    <input class="search"
+           id="search"
+           type="search"
+           aria-label="Search traditions"
+           placeholder="Search traditions, temples, scriptures…">
 
-<div class="grid" id="libraryGrid"></div>
+    <div class="grid" id="cards"></div>
 
-<div class="notice">
-Translations and interpretations may differ. Copyright and usage rights belong to the respective publishers and authors. 4Gods.com links to external resources rather than reproducing entire copyrighted works.
-</div>
-
-</div>
-
-</section>
-
-<section id="guidance" class="alternate">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Find a Moment of Understanding</div>
-<h2>Spiritual Reflection Center</h2>
-<p>Choose a subject and discover a thoughtful reflection.</p>
-</div>
-
-<div class="grid two">
-
-<article class="card">
-
-<h3>What Is on Your Mind?</h3>
-
-<label for="guidanceTopic">Choose a topic</label>
-
-<select id="guidanceTopic">
-<option value="hope">Finding Hope</option>
-<option value="purpose">Finding Purpose</option>
-<option value="forgiveness">Forgiveness</option>
-<option value="gratitude">Gratitude</option>
-<option value="loneliness">Loneliness</option>
-<option value="grief">Grief and Loss</option>
-<option value="peace">Inner Peace</option>
-<option value="faith">Questions of Faith</option>
-<option value="kindness">Compassion and Kindness</option>
-<option value="change">Facing Change</option>
-</select>
-
-<button class="btn" id="showGuidance" style="margin-top:15px">Read Reflection</button>
-
-<p class="muted" style="margin-top:20px">
-These are predefined educational reflections, not personalized AI responses or divine messages.
-</p>
-
-</article>
-
-<article class="card">
-
-<div class="icon">🕊️</div>
-
-<h3 id="guidanceTitle">Finding Hope</h3>
-
-<p class="prayer-text" id="guidanceText"></p>
-
-<button class="btn small outline" id="saveReflection">Save to Gratitude Journal</button>
-
-</article>
-
-</div>
-
-<div class="notice">
-
-Spiritual reflection is not a substitute for professional medical, mental health, legal or other qualified assistance. For personal religious guidance, consider speaking with a trusted leader or counselor.
-
-</div>
-
-</div>
+    <p id="empty"
+       hidden
+       data-en="No matching topics."
+       data-hi="कोई विषय नहीं मिला।">
+       No matching topics.
+    </p>
 
 </section>
 
-<section id="alarm">
+<section class="dark" id="meditate">
 
-<div class="container">
+    <div class="wrap center">
 
-<div class="section-title">
-<div class="eyebrow">Make Time for What Matters</div>
-<h2>⏰ Spiritual Alarm</h2>
-<p>Create personal reminders for prayer, meditation, gratitude or quiet reflection.</p>
-</div>
+        <svg class="mandala"
+             viewBox="0 0 100 100"
+             aria-hidden="true">
 
-<div class="grid two">
+            <g fill="none"
+               stroke="#eac47c"
+               stroke-width="1.5">
 
-<article class="card">
+                <circle cx="50" cy="50" r="46"/>
 
-<h3>Set Your Spiritual Reminder</h3>
+                <circle cx="50" cy="50" r="22"/>
 
-<div class="field">
-<label for="alarmTime">Reminder Time</label>
-<input type="time" id="alarmTime" value="08:00">
-</div>
+                <ellipse cx="50" cy="50"
+                         rx="18" ry="44"/>
 
-<div class="field">
-<label for="alarmMessage">Reminder Purpose</label>
-<select id="alarmMessage">
-<option>Morning Prayer</option>
-<option>Afternoon Prayer</option>
-<option>Evening Prayer</option>
-<option>Meditation</option>
-<option>Moment of Gratitude</option>
-<option>Read Sacred Scriptures</option>
-<option>Perform an Act of Kindness</option>
-<option>Personal Reflection</option>
-</select>
-</div>
+                <ellipse cx="50" cy="50"
+                         rx="18" ry="44"
+                         transform="rotate(45 50 50)"/>
 
-<div class="actions">
-<button class="btn" id="setAlarm">Activate Reminder</button>
-<button class="btn outline" id="disableAlarm">Turn Off</button>
-</div>
+                <ellipse cx="50" cy="50"
+                         rx="18" ry="44"
+                         transform="rotate(90 50 50)"/>
 
-</article>
+                <ellipse cx="50" cy="50"
+                         rx="18" ry="44"
+                         transform="rotate(135 50 50)"/>
 
-<article class="card center">
+            </g>
 
-<div class="icon">⏰</div>
+        </svg>
 
-<h3>Your Local Time</h3>
+        <h2 data-en="A moment of peace"
+            data-hi="शांति का एक क्षण">
+            A moment of peace
+        </h2>
 
-<div class="alarm-display" id="localClock">--</div>
+        <p data-en="Sit comfortably and breathe naturally. Take a quiet moment for yourself."
+           data-hi="आराम से बैठें और स्वाभाविक रूप से साँस लें। अपने लिए कुछ शांत क्षण निकालें।">
+           Sit comfortably and breathe naturally. Take a quiet moment for yourself.
+        </p>
 
-<p id="alarmStatus" aria-live="polite">No active reminder.</p>
+        <select id="duration"
+                aria-label="Meditation duration">
 
-<button class="btn small outline" id="testAlarm">Test Reminder Sound</button>
+            <option value="60">1 min</option>
+            <option value="300" selected>5 min</option>
+            <option value="600">10 min</option>
+            <option value="1200">20 min</option>
 
-</article>
+        </select>
 
-</div>
+        <div class="timer" id="clock">05:00</div>
 
-<div class="notice">
-Keep 4Gods.com open for reminders to operate. Browser restrictions, sleeping devices and muted audio may prevent a reminder from sounding. This is not a background alarm service.
-</div>
+        <button id="start"
+                data-en="Start"
+                data-hi="शुरू करें">
+                Start
+        </button>
 
-</div>
+        <button id="pause"
+                data-en="Pause"
+                data-hi="रोकें">
+                Pause
+        </button>
 
-</section>
+        <button id="reset"
+                data-en="Reset"
+                data-hi="रीसेट">
+                Reset
+        </button>
 
-<section id="meditation" class="alternate">
+        <p id="timerstatus" role="status"></p>
 
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Quiet the Mind</div>
-<h2>Meditation & Mindful Breathing</h2>
-<p>Take a few moments for peaceful reflection and comfortable, unforced breathing.</p>
-</div>
-
-<div class="grid two">
-
-<article class="card center">
-
-<h3>Guided Breathing</h3>
-
-<div class="breath-area">
-
-<div class="breath-circle" id="breathCircle">
-Ready
-</div>
-
-</div>
-
-<p id="breathStatus" aria-live="polite">Breathe gently at a comfortable pace.</p>
-
-<button class="btn" id="startBreathing">Start Breathing</button>
-
-<button class="btn outline" id="stopBreathing">Stop</button>
-
-</article>
-
-<article class="card center">
-
-<h3>Quiet Meditation Timer</h3>
-
-<div class="icon">🧘</div>
-
-<label for="meditationMinutes">Choose Duration</label>
-
-<select id="meditationMinutes">
-<option value="1">1 Minute</option>
-<option value="3">3 Minutes</option>
-<option value="5" selected>5 Minutes</option>
-<option value="10">10 Minutes</option>
-<option value="15">15 Minutes</option>
-<option value="20">20 Minutes</option>
-</select>
-
-<div class="timer" id="meditationTimer">05:00</div>
-
-<button class="btn" id="startMeditation">Start Meditation</button>
-
-<button class="btn outline" id="stopMeditation">Reset</button>
-
-<p id="meditationStatus" style="margin-top:15px">Find a comfortable, quiet place.</p>
-
-</article>
-
-</div>
-
-<div class="notice">
-Breathing exercises are optional. Do not force your breathing or hold your breath. Stop if you feel dizzy, uncomfortable or short of breath.
-</div>
-
-</div>
+    </div>
 
 </section>
 
-<section id="journal">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Appreciate the Blessings of Life</div>
-<h2>My Gratitude Journal</h2>
-<p>A personal space to record the moments, people and experiences you appreciate.</p>
-</div>
-
-<div class="grid two">
-
-<article class="card">
-
-<h3>What Are You Grateful for Today?</h3>
-
-<form id="gratitudeForm">
-
-<div class="field">
-<label for="gratitudeTitle">Title</label>
-<input id="gratitudeTitle" maxlength="100" required placeholder="A blessing in my life">
-</div>
-
-<div class="field">
-<label for="gratitudeText">Your Reflection</label>
-<textarea id="gratitudeText" rows="6" maxlength="5000" required placeholder="Today I am grateful for..."></textarea>
-</div>
-
-<button class="btn" type="submit">Save My Reflection</button>
-
-</form>
-
-</article>
-
-<article class="card">
-
-<h3>My Saved Reflections</h3>
-
-<div class="saved-list" id="gratitudeList"></div>
-
-<div class="actions">
-<button class="btn small" id="copyGratitude">Copy Journal</button>
-<button class="btn small outline" id="clearGratitude">Clear Journal</button>
-</div>
-
-</article>
-
-</div>
-
-</div>
-
-</section>
-
-<section id="prayer-journal" class="alternate">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">A Personal Place for Faith</div>
-<h2>My Private Prayer Journal</h2>
-<p>Write prayers, hopes and intentions for yourself and others.</p>
-</div>
-
-<div class="grid two">
-
-<article class="card">
-
-<h3>Write a Personal Prayer</h3>
-
-<form id="prayerForm">
-
-<div class="field">
-<label for="prayerTitle">Prayer Title</label>
-<input id="prayerTitle" required maxlength="100" placeholder="Prayer for someone I love">
-</div>
-
-<div class="field">
-<label for="prayerText">Your Prayer</label>
-<textarea id="prayerText" rows="6" maxlength="5000" required placeholder="Write your personal prayer..."></textarea>
-</div>
-
-<button class="btn" type="submit">Save My Prayer</button>
-
-</form>
-
-</article>
-
-<article class="card">
-
-<h3>My Saved Prayers</h3>
-
-<div class="saved-list" id="prayerList"></div>
-
-<div class="actions">
-<button class="btn small" id="copyPrayers">Copy Prayers</button>
-<button class="btn small outline" id="clearPrayers">Clear Prayers</button>
-</div>
-
-</article>
-
-</div>
-
-<div class="notice">
-Your prayers and journal entries are saved locally in this browser, not published online. Browser storage is not encrypted by this website. Avoid entering sensitive information on shared devices.
-</div>
-
-</div>
-
-</section>
-
-<section id="worship">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Find a Community</div>
-<h2>Places of Worship</h2>
-<p>Discover religious and spiritual communities near you or anywhere in the world.</p>
-</div>
-
-<div class="grid two">
-
-<article class="card">
-
-<h3>Find a Place of Worship</h3>
-
-<form id="worshipForm">
-
-<div class="field">
-<label for="worshipType">Religious Tradition</label>
-
-<select id="worshipType">
-<option value="places of worship">All Places of Worship</option>
-<option value="Christian churches">Christian Churches</option>
-<option value="Catholic churches">Catholic Churches</option>
-<option value="Orthodox churches">Orthodox Churches</option>
-<option value="Jewish synagogues">Jewish Synagogues</option>
-<option value="Muslim mosques">Muslim Mosques</option>
-<option value="Hindu temples">Hindu Temples</option>
-<option value="Buddhist temples">Buddhist Temples</option>
-<option value="Sikh gurdwaras">Sikh Gurdwaras</option>
-<option value="Jain temples">Jain Temples</option>
-<option value="Bahai centers">Baháʼí Centers</option>
-<option value="meditation centers">Meditation Centers</option>
-<option value="Unitarian Universalist congregations">Unitarian Universalist Congregations</option>
-</select>
-
-</div>
-
-<div class="field">
-<label for="worshipLocation">City, ZIP Code or Country</label>
-<input id="worshipLocation" placeholder="Enter a location or leave blank for nearby results">
-</div>
-
-<button class="btn" type="submit">Find Places of Worship</button>
-
-</form>
-
-</article>
-
-<article class="card">
-
-<div class="icon">🌎</div>
-
-<h3>Religious Communities Worldwide</h3>
-
-<p>Explore communities, worship services and opportunities to learn about different faiths.</p>
-
-<div class="resource-list">
-
-<a class="resource-link" href="https://www.google.com/maps/search/churches+near+me/" target="_blank" rel="noopener noreferrer">Churches Near Me</a>
-
-<a class="resource-link" href="https://www.google.com/maps/search/synagogues+near+me/" target="_blank" rel="noopener noreferrer">Synagogues Near Me</a>
-
-<a class="resource-link" href="https://www.google.com/maps/search/mosques+near+me/" target="_blank" rel="noopener noreferrer">Mosques Near Me</a>
-
-<a class="resource-link" href="https://www.google.com/maps/search/temples+near+me/" target="_blank" rel="noopener noreferrer">Temples Near Me</a>
-
-</div>
-
-</article>
-
-</div>
-
-</div>
-
-</section>
-
-<section id="calendar" class="alternate">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Celebrating Traditions</div>
-<h2>Religious Holidays & Observances</h2>
-<p>Explore important celebrations and periods of reflection from around the world.</p>
-</div>
-
-<div class="grid" id="calendarGrid"></div>
-
-<div class="notice">
-Many religious observances follow lunar, lunisolar or traditional calendars. Dates can vary by year, location and religious community. Confirm dates with the appropriate religious organization.
-</div>
-
-</div>
-
-</section>
-
-<section id="music">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">The Sound of Reflection</div>
-<h2>Spiritual Music & Peaceful Sounds</h2>
-<p>Discover public music collections, devotional performances and relaxing sounds.</p>
-</div>
-
-<div class="grid" id="musicGrid"></div>
-
-</div>
-
-</section>
-
-<section id="broadcasts" class="alternate">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Connecting Across the World</div>
-<h2>Public Worship & Spiritual Broadcasts</h2>
-<p>Find public services, religious teachings and spiritual broadcasts from their respective providers.</p>
-</div>
-
-<div class="grid" id="broadcastGrid"></div>
-
-<div class="notice">
-Broadcasts are operated by independent organizations. Some programs may be recorded rather than live. Availability, schedules, advertisements and content are controlled by the providers.
-</div>
-
-</div>
-
-</section>
-
-<section id="kindness">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Goodness in Action</div>
-<h2>❤️ Daily Acts of Kindness</h2>
-<p>Small acts of compassion can make a meaningful difference.</p>
-</div>
-
-<div class="kindness-box">
-
-<div style="font-size:3rem">🤝</div>
-
-<h3>Today's Kindness Challenge</h3>
-
-<p class="quote-text" id="kindnessChallenge"></p>
-
-<button class="btn" id="completeKindness">I Completed This Today</button>
-
-<button class="btn outline" id="newKindness">Another Idea</button>
-
-<p id="kindnessStatus" aria-live="polite" style="margin-top:20px"></p>
-
-</div>
-
-<div class="grid" style="margin-top:25px">
-
-<article class="card center">
-<div class="icon">❤️</div>
-<h3>My Acts of Kindness</h3>
-<div class="timer" id="kindnessCount">0</div>
-<p>Personal completed challenges saved in this browser.</p>
-</article>
-
-<article class="card center">
-<div class="icon">🌱</div>
-<h3>Make a Difference</h3>
-<p>Offer encouragement, help a neighbor, volunteer or support someone who needs companionship.</p>
-<a class="btn" href="#charities">Explore Volunteer Opportunities</a>
-</article>
-
-</div>
-
-</div>
-
-</section>
-
-<section id="charities" class="alternate">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Helping Humanity</div>
-<h2>Charities & Volunteer Opportunities</h2>
-<p>Explore established organizations working to improve lives around the world.</p>
-</div>
-
-<div class="grid" id="charityGrid"></div>
-
-<div class="notice">
-4Gods.com does not collect charitable donations. Donations are made directly through the respective organizations. Research any charity before contributing.
-</div>
-
-<div class="center">
-
-<a class="btn" href="https://www.charitynavigator.org/" target="_blank" rel="noopener noreferrer">Research Charities</a>
-
-<a class="btn outline" href="https://www.volunteermatch.org/" target="_blank" rel="noopener noreferrer">Find Volunteer Opportunities</a>
-
-</div>
-
-</div>
-
-</section>
-
-<section id="memorial">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Forever in Our Hearts</div>
-<h2>🕯️ Memorial Garden</h2>
-<p>A personal place to remember loved ones and celebrate the lives that touched yours.</p>
-</div>
-
-<div class="grid two">
-
-<article class="card">
-
-<h3>Light a Virtual Candle</h3>
-
-<form id="memorialForm">
-
-<div class="field">
-<label for="memorialName">In Memory Of</label>
-<input id="memorialName" maxlength="100" required placeholder="Name of your loved one">
-</div>
-
-<div class="field">
-<label for="memorialMessage">Your Message</label>
-<textarea id="memorialMessage" rows="5" maxlength="2000" required placeholder="Forever remembered..."></textarea>
-</div>
-
-<button class="btn" type="submit">Light a Candle</button>
-
-</form>
-
-</article>
-
-<article class="card memorial">
-
-<div class="candle">🕯️</div>
-
-<h3>My Memorial Garden</h3>
-
-<p>Personal memorials saved on this device.</p>
-
-<div id="memorialList" class="saved-list"></div>
-
-<button class="btn small outline" id="clearMemorials">Clear Memorials</button>
-
-</article>
-
-</div>
-
-</div>
-
-</section>
-
-<div class="banner">
-
-<div class="hero-symbol">✧</div>
-
-<h2>Different Beliefs. Shared Humanity.</h2>
-
-<p>We may follow different traditions, ask different questions and understand the world in different ways. We can still treat one another with dignity, compassion and respect.</p>
-
-<a class="btn" href="#kindness">Make a Difference Today</a>
-
-</div>
-
-<section id="contact">
-
-<div class="container">
-
-<div class="section-title">
-<div class="eyebrow">Connect With Us</div>
-<h2>Contact & Partnership Opportunities</h2>
-<p>Help us build a welcoming global destination for spiritual discovery.</p>
-</div>
-
-<div class="grid">
-
-<article class="card center">
-<div class="icon">🤝</div>
-<h3>Strategic Partnerships</h3>
-<p>Explore collaborations with educational, spiritual and community organizations.</p>
-<a class="btn" href="mailto:ALL4aim@hotmail.com?subject=4Gods%20Strategic%20Partnership">Contact Us</a>
-</article>
-
-<article class="card center">
-<div class="icon">📖</div>
-<h3>Content Contributions</h3>
-<p>Suggest educational resources, spiritual writings and relevant public materials.</p>
-<a class="btn" href="mailto:ALL4aim@hotmail.com?subject=4Gods%20Content%20Contribution">Contact Us</a>
-</article>
-
-<article class="card center">
-<div class="icon">❤️</div>
-<h3>Charitable Organizations</h3>
-<p>Suggest established charities and volunteer organizations for consideration.</p>
-<a class="btn" href="mailto:ALL4aim@hotmail.com?subject=4Gods%20Charitable%20Organization">Contact Us</a>
-</article>
-
-<article class="card center">
-<div class="icon">✉️</div>
-<h3>General Inquiries</h3>
-<p>Questions, corrections, suggestions and business opportunities.</p>
-<a class="btn" href="mailto:ALL4aim@hotmail.com?subject=4Gods%20General%20Inquiry">Contact Us</a>
-</article>
-
-</div>
-
-<div class="center" style="margin-top:30px">
-
-<p>Contact 4Gods.com directly:</p>
-
-<a href="mailto:ALL4aim@hotmail.com" style="font-size:1.2em;font-weight:bold;overflow-wrap:anywhere">ALL4aim@hotmail.com</a>
-
-</div>
-
-</div>
+<section id="festivals" class="wrap">
+
+    <h2 data-en="Sacred calendars and festivals"
+        data-hi="पवित्र पंचांग और त्योहार">
+        Sacred calendars and festivals
+    </h2>
+
+    <div class="grid" id="calendar"></div>
+
+    <p data-en="Festival dates may vary by location and tradition. Consult the linked calendars for current dates."
+       data-hi="त्योहारों की तिथियाँ स्थान और परंपरा के अनुसार बदल सकती हैं। वर्तमान तिथियों के लिए दिए गए पंचांग देखें।">
+       Festival dates may vary by location and tradition. Consult the linked calendars for current dates.
+    </p>
 
 </section>
 
@@ -1701,1465 +493,592 @@ Broadcasts are operated by independent organizations. Some programs may be recor
 
 <footer>
 
-<div class="logo">4GODS<span>.COM</span></div>
+    <h3>4Gods.com</h3>
 
-<p style="color:var(--goldlight);font-family:Georgia,serif;font-size:1.4rem">One World. Many Beliefs.</p>
+    <p data-en="An independent educational website welcoming people of all faiths and none. We do not claim that all religions teach the same beliefs, or endorse any particular religion."
+       data-hi="एक स्वतंत्र शैक्षिक वेबसाइट जो सभी आस्थाओं और नास्तिक विचारों का स्वागत करती है। हम किसी विशेष धर्म का समर्थन नहीं करते।">
+       An independent educational website welcoming people of all faiths and none. We do not claim that all religions teach the same beliefs, or endorse any particular religion.
+    </p>
 
-<p>Faith • Hope • Wisdom • Humanity</p>
+    <small>
+        External resources are independently operated.
+        No account required.
+        Language preference is stored on your device.
+        External images and links may contact third-party services.
+    </small>
 
-<div class="footer-links">
-<a href="#religions">World Religions</a>
-<a href="#prayers">Prayers</a>
-<a href="#library">Library</a>
-<a href="#journal">My Journal</a>
-<a href="#contact">Contact</a>
-</div>
-
-<div class="footer-links">
-<a href="#privacy" data-legal="privacy">Privacy Policy</a>
-<a href="#terms" data-legal="terms">Terms of Use</a>
-<a href="#disclaimer" data-legal="disclaimer">Disclaimer</a>
-<a href="#accessibility" data-legal="accessibility">Accessibility</a>
-</div>
-
-<small>
-4Gods.com is an independent educational and inspirational website. It is not affiliated with or endorsed by any religious institution unless expressly stated.
-</small>
-
-<small>
-All religious traditions and individual beliefs deserve respectful treatment.
-</small>
-
-<p style="margin-top:25px">© <span id="year"></span> 4Gods.com</p>
+    <small>
+        © <span id="year"></span> 4Gods.com
+    </small>
 
 </footer>
 
-<button id="backTop" aria-label="Back to top">↑</button>
-
-<dialog id="legalDialog">
-
-<button class="btn small dialog-close" id="closeDialog">Close ✕</button>
-
-<div id="legalContent"></div>
-
-</dialog>
-
-<dialog id="alarmDialog">
-
-<h2>✧ Your Spiritual Reminder</h2>
-
-<p id="alarmDialogMessage"></p>
-
-<p>Take a moment for yourself, your faith or your personal reflection.</p>
-
-<button class="btn" id="dismissAlarm">Dismiss Reminder</button>
-
-</dialog>
-
 <script>
 
-"use strict";
+const topics = [
 
-const $=id=>document.getElementById(id);
+    [
+        'Hinduism',
+        'हिन्दू धर्म',
+        'Explore diverse Hindu traditions, deities, dharma and devotion.',
+        'हिन्दू परंपराओं, देवी-देवताओं, धर्म और भक्ति को जानें।',
+        'ॐ',
+        'https://en.wikipedia.org/wiki/Hinduism',
+        'https://images.unsplash.com/photo-1606293926075-69a00dbfde81?auto=format&fit=crop&w=800&q=80'
+    ],
 
-const email="ALL4aim@hotmail.com";
+    [
+        'Buddhism',
+        'बौद्ध धर्म',
+        'Learn about the Four Noble Truths, compassion and the Eightfold Path.',
+        'चार आर्य सत्य, करुणा और अष्टांगिक मार्ग को जानें।',
+        '☸',
+        'https://www.buddhanet.net/',
+        'https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=800&q=80'
+    ],
 
-const escapeHTML=value=>String(value??"").replace(/[&<>"']/g,c=>({
-"&":"&amp;",
-"<":"&lt;",
-">":"&gt;",
-'"':"&quot;",
-"'":"&#39;"
-}[c]));
+    [
+        'Christianity',
+        'ईसाई धर्म',
+        'Explore Christian traditions, scripture and teachings about love and faith.',
+        'ईसाई परंपराओं, बाइबल, प्रेम और विश्वास की शिक्षाओं को जानें।',
+        '✝',
+        'https://www.biblegateway.com/',
+        ''
+    ],
 
-function readStore(key,fallback){
-try{
-const value=localStorage.getItem("4gods_"+key);
-return value===null?fallback:JSON.parse(value);
-}catch(e){
-return fallback;
-}
-}
+    [
+        'Bhagavad Gita',
+        'भगवद्गीता',
+        'Read the dialogue between Krishna and Arjuna with translations and commentary.',
+        'कृष्ण और अर्जुन का संवाद अनुवाद और व्याख्या सहित पढ़ें।',
+        'ॐ',
+        'https://www.gitasupersite.iitk.ac.in/',
+        ''
+    ],
 
-function saveStore(key,value){
-try{
-localStorage.setItem("4gods_"+key,JSON.stringify(value));
-return true;
-}catch(e){
-return false;
-}
-}
+    [
+        'Hindu deities',
+        'हिन्दू देवी-देवता',
+        'Discover traditions associated with Shiva, Vishnu, Devi, Ganesha and others.',
+        'शिव, विष्णु, देवी, गणेश और अन्य देवी-देवताओं की परंपराएँ जानें।',
+        '✦',
+        'https://en.wikipedia.org/wiki/Hindu_deities',
+        ''
+    ],
 
-function externalLink(url,label,style="btn"){
-return `<a class="${style}" href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(label)}</a>`;
-}
+    [
+        'Mantras',
+        'मंत्र',
+        'Explore sacred sounds and their meanings in different traditions.',
+        'पवित्र ध्वनियों और उनके अर्थों को जानें।',
+        'ॐ',
+        'https://en.wikipedia.org/wiki/Mantra',
+        ''
+    ],
 
-function searchURL(query){
-return "https://www.google.com/search?q="+encodeURIComponent(query);
-}
+    [
+        'Sacred India',
+        'पवित्र भारत',
+        'Discover pilgrimage sites, temples and cultural heritage.',
+        'तीर्थस्थलों, मंदिरों और सांस्कृतिक विरासत को जानें।',
+        '✧',
+        'https://www.incredibleindia.gov.in/',
+        ''
+    ],
 
-function youtubeURL(query){
-return "https://www.youtube.com/results?search_query="+encodeURIComponent(query);
-}
+    [
+        'Himalayan journeys',
+        'हिमालय की यात्रा',
+        'Explore the landscapes and cultural heritage of the Himalayas.',
+        'हिमालय के प्राकृतिक दृश्यों और सांस्कृतिक विरासत को जानें।',
+        '△',
+        'https://whc.unesco.org/',
+        'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80'
+    ],
 
-function localDate(){
-const now=new Date();
-return now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0");
-}
+    [
+        'Islam',
+        'इस्लाम',
+        'Learn about Islamic faith, worship and scripture.',
+        'इस्लामी आस्था, इबादत और धर्मग्रंथ को जानें।',
+        '☪',
+        'https://quran.com/',
+        ''
+    ],
 
-function dayNumber(){
-const now=new Date();
-return Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000);
-}
+    [
+        'Sikhism',
+        'सिख धर्म',
+        'Explore Sikh teachings, equality and selfless service.',
+        'सिख शिक्षाओं, समानता और निःस्वार्थ सेवा को जानें।',
+        '☬',
+        'https://www.sikhs.org/',
+        ''
+    ],
 
-function openDialog(dialog){
-if(typeof dialog.showModal==="function"){
-if(!dialog.open)dialog.showModal();
-}else{
-dialog.setAttribute("open","");
-}
-}
+    [
+        'Jainism',
+        'जैन धर्म',
+        'Explore nonviolence, self-discipline and Jain philosophy.',
+        'अहिंसा, आत्मसंयम और जैन दर्शन को जानें।',
+        '✧',
+        'https://en.wikipedia.org/wiki/Jainism',
+        ''
+    ],
 
-function closeDialog(dialog){
-if(typeof dialog.close==="function")dialog.close();
-else dialog.removeAttribute("open");
-}
+    [
+        'Judaism',
+        'यहूदी धर्म',
+        'Explore Jewish scripture, history and traditions.',
+        'यहूदी धर्मग्रंथ, इतिहास और परंपराएँ जानें।',
+        '✡',
+        'https://www.sefaria.org/',
+        ''
+    ],
 
-$("year").textContent=new Date().getFullYear();
-
-$("todayDate").textContent=new Date().toLocaleDateString("en-US",{
-weekday:"long",
-month:"long",
-day:"numeric",
-year:"numeric"
-});
-
-$("menuButton").onclick=()=>{
-const active=$("navigation").classList.toggle("open");
-$("menuButton").setAttribute("aria-expanded",String(active));
-};
-
-document.querySelectorAll("#navigation a").forEach(link=>{
-link.onclick=()=>{
-$("navigation").classList.remove("open");
-$("menuButton").setAttribute("aria-expanded","false");
-};
-});
-
-function setAccessibility(){
-const large=readStore("largeText",false);
-const contrast=readStore("contrast",false);
-document.body.classList.toggle("large-text",large);
-document.body.classList.toggle("high-contrast",contrast);
-$("textToggle").setAttribute("aria-pressed",String(large));
-$("contrastToggle").setAttribute("aria-pressed",String(contrast));
-}
-
-$("textToggle").onclick=()=>{
-const active=document.body.classList.toggle("large-text");
-saveStore("largeText",active);
-$("textToggle").setAttribute("aria-pressed",String(active));
-};
-
-$("contrastToggle").onclick=()=>{
-const active=document.body.classList.toggle("high-contrast");
-saveStore("contrast",active);
-$("contrastToggle").setAttribute("aria-pressed",String(active));
-};
-
-setAccessibility();
-
-$("backTop").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
-
-async function copyText(text){
-try{
-await navigator.clipboard.writeText(text);
-alert("Copied successfully.");
-}catch(e){
-const area=document.createElement("textarea");
-area.value=text;
-area.style.position="fixed";
-area.style.left="-9999px";
-document.body.appendChild(area);
-area.select();
-let copied=false;
-try{copied=document.execCommand("copy");}catch(error){}
-area.remove();
-if(copied)alert("Copied successfully.");
-else window.prompt("Copy this text:",text);
-}
-}
-
-async function shareText(title,text){
-if(navigator.share){
-try{
-await navigator.share({title,text});
-}catch(e){
-if(e.name!=="AbortError")copyText(text);
-}
-}else{
-copyText(text);
-}
-}
-
-const quotes=[
-
-["Kindness is a language that every heart can understand.","A small act of compassion can change the direction of someone's day."],
-
-["You do not have to understand every belief to respect every person.","Practice listening without feeling the need to agree."],
-
-["Hope begins when we recognize that tomorrow is not yet written.","Give yourself permission to imagine a better future."],
-
-["Gratitude turns ordinary moments into meaningful memories.","Name three simple things you appreciate today."],
-
-["The good we do for others becomes part of the world we leave behind.","Consider one action that could make someone else's life easier."],
-
-["Peace grows when understanding becomes more important than winning.","Approach a disagreement with curiosity instead of hostility."],
-
-["Wisdom begins with the willingness to learn.","Allow yourself to discover something unfamiliar today."],
-
-["Compassion does not require identical beliefs.","Offer kindness to someone whose experiences differ from yours."],
-
-["Every day offers another opportunity to become more generous.","Give your time, encouragement or attention to someone today."],
-
-["A meaningful life is built through meaningful moments.","Be present for the people and experiences around you."],
-
-["Forgiveness can be a step toward freedom, without forgetting what happened.","You can release resentment while maintaining healthy boundaries."],
-
-["Your circumstances may change, but your capacity for kindness remains.","Choose one helpful action within your control."],
-
-["Faith and curiosity can share the same journey.","Questions can lead to deeper understanding."],
-
-["The greatest gifts are not always the things we can purchase.","Give someone your undivided attention today."],
-
-["A peaceful heart can begin with a single quiet moment.","Take time away from distractions and reflect."],
-
-["We honor humanity when we recognize dignity in one another.","Treat each person as someone whose life matters."],
-
-["Generosity begins with noticing the needs of others.","Look for an opportunity to offer practical help."],
-
-["The beauty of life is often found in its simplest moments.","Notice the world around you with appreciation."],
-
-["Courage can mean continuing even when certainty is absent.","Take one manageable step toward something meaningful."],
-
-["Let your actions express the values you hope to see in the world.","Choose a value and put it into practice today."],
-
-["Different paths can teach us different lessons.","Explore a tradition or perspective you have never studied."],
-
-["A moment of patience can prevent a lifetime of regret.","Give yourself time before responding to frustration."],
-
-["Remembering someone with love is a way of honoring their life.","Reflect on a meaningful memory of someone important to you."],
-
-["The measure of kindness is not the recognition it receives.","Do something helpful without expecting acknowledgment."],
-
-["Understanding begins where assumptions end.","Ask a sincere question instead of making a judgment."],
-
-["Not every question needs an immediate answer.","Make room for uncertainty and thoughtful exploration."],
-
-["The world becomes more welcoming when we make room for one another.","Include someone who might otherwise feel overlooked."],
-
-["What we practice daily shapes the people we become.","Choose a small habit that reflects your values."],
-
-["You can seek peace without surrendering your principles.","Be respectful while remaining true to your convictions."],
-
-["Every person carries a story we may never fully know.","Respond to others with patience and consideration."],
-
-["Today is an opportunity to leave something good behind.","Create one positive memory through your actions."]
+    [
+        'World religions',
+        'विश्व धर्म',
+        'Discover religious diversity and the history of spiritual traditions.',
+        'धार्मिक विविधता और आध्यात्मिक परंपराओं का इतिहास जानें।',
+        '◎',
+        'https://www.britannica.com/topic/religion',
+        ''
+    ]
 
 ];
 
-let quoteIndex=dayNumber()%quotes.length;
+const reflections = [
 
-function renderQuote(){
-$("dailyQuote").textContent=quotes[quoteIndex][0];
-$("dailyReflection").textContent=quotes[quoteIndex][1];
-$("quoteSource").textContent="4Gods.com • Original Daily Reflection";
-}
+    [
+        'Kindness begins with the next person you meet.',
+        'दयालुता की शुरुआत उस अगले व्यक्ति से होती है जिससे आप मिलते हैं।'
+    ],
 
-$("anotherQuote").onclick=()=>{
-quoteIndex=(quoteIndex+1)%quotes.length;
-renderQuote();
-};
+    [
+        'Peace grows when we listen without rushing to judge.',
+        'जब हम बिना जल्दबाजी में निर्णय लिए सुनते हैं, तब शांति बढ़ती है।'
+    ],
 
-$("shareQuote").onclick=()=>{
-shareText("Daily Inspiration",quotes[quoteIndex][0]+"\n\n"+quotes[quoteIndex][1]+"\n\n4Gods.com\nhttps://4gods.com/");
-};
+    [
+        'Let gratitude make ordinary moments extraordinary.',
+        'कृतज्ञता साधारण क्षणों को असाधारण बना देती है।'
+    ],
 
-renderQuote();
+    [
+        'Respect does not require agreement.',
+        'सम्मान के लिए सहमति आवश्यक नहीं है।'
+    ],
 
-const religions=[
+    [
+        'A small act of compassion can brighten an entire day.',
+        'करुणा का एक छोटा कार्य पूरे दिन को उज्ज्वल बना सकता है।'
+    ],
 
-{
-name:"Christianity",
-symbol:"✝",
-description:"A diverse religious tradition centered on the life, teachings, death and resurrection of Jesus Christ.",
-texts:"The Bible",
-themes:"Faith, grace, salvation, love and compassion.",
-url:"https://www.britannica.com/topic/Christianity"
-},
+    [
+        'Make room for silence and thoughtful reflection.',
+        'मौन और चिंतन के लिए समय निकालें।'
+    ],
 
-{
-name:"Judaism",
-symbol:"✡",
-description:"An ancient monotheistic tradition rooted in the covenant, Jewish history, religious law and community.",
-texts:"Tanakh, Torah and rabbinic literature",
-themes:"Covenant, justice, study, worship and ethical responsibility.",
-url:"https://www.britannica.com/topic/Judaism"
-},
-
-{
-name:"Islam",
-symbol:"☪",
-description:"A monotheistic religion centered on worship of God, known in Arabic as Allah, and the teachings conveyed through the Prophet Muhammad.",
-texts:"The Quran and Hadith",
-themes:"Faith, prayer, charity, fasting and pilgrimage.",
-url:"https://www.britannica.com/topic/Islam"
-},
-
-{
-name:"Hinduism",
-symbol:"ॐ",
-description:"A diverse family of religious and philosophical traditions originating in the Indian subcontinent.",
-texts:"Vedas, Upanishads, Bhagavad Gita and other texts",
-themes:"Dharma, karma, devotion, liberation and spiritual knowledge.",
-url:"https://www.britannica.com/topic/Hinduism"
-},
-
-{
-name:"Buddhism",
-symbol:"☸",
-description:"Religious and philosophical traditions originating in the teachings of Siddhartha Gautama, the Buddha.",
-texts:"Tripitaka and numerous sutras",
-themes:"Compassion, wisdom, mindfulness and liberation from suffering.",
-url:"https://www.britannica.com/topic/Buddhism"
-},
-
-{
-name:"Sikhism",
-symbol:"☬",
-description:"A religious tradition originating in Punjab with Guru Nanak and the teachings of the Sikh Gurus.",
-texts:"Guru Granth Sahib",
-themes:"Devotion to one God, equality, honest living and selfless service.",
-url:"https://www.britannica.com/topic/Sikhism"
-},
-
-{
-name:"Jainism",
-symbol:"✧",
-description:"An ancient Indian religious tradition emphasizing spiritual liberation through ethical discipline.",
-texts:"Agamas and other Jain writings",
-themes:"Nonviolence, truthfulness, nonattachment and self-discipline.",
-url:"https://www.britannica.com/topic/Jainism"
-},
-
-{
-name:"Taoism",
-symbol:"☯",
-description:"Chinese philosophical and religious traditions concerned with the Tao, natural harmony and cultivation.",
-texts:"Tao Te Ching, Zhuangzi and other writings",
-themes:"Harmony, simplicity, balance and naturalness.",
-url:"https://www.britannica.com/topic/Daoism"
-},
-
-{
-name:"Confucianism",
-symbol:"仁",
-description:"A Chinese ethical and philosophical tradition associated with Confucius and later thinkers.",
-texts:"Analects, Four Books and Five Classics",
-themes:"Humaneness, education, family, ethics and social responsibility.",
-url:"https://www.britannica.com/topic/Confucianism"
-},
-
-{
-name:"Shinto",
-symbol:"⛩",
-description:"Japanese religious traditions involving reverence for kami, sacred places, rituals and community.",
-texts:"Kojiki, Nihon Shoki and traditional writings",
-themes:"Purification, gratitude, nature and reverence.",
-url:"https://www.britannica.com/topic/Shinto"
-},
-
-{
-name:"Baháʼí Faith",
-symbol:"✦",
-description:"A religious tradition founded in the nineteenth century through the teachings of Baháʼu'lláh.",
-texts:"Writings of Baháʼu'lláh and other central figures",
-themes:"Unity of humanity, equality, peace and spiritual development.",
-url:"https://www.bahai.org/"
-},
-
-{
-name:"Secular Humanism",
-symbol:"🌐",
-description:"A nonreligious ethical worldview emphasizing reason, human welfare and responsibility.",
-texts:"Humanist philosophical and ethical writings",
-themes:"Human dignity, critical inquiry, compassion and human rights.",
-url:"https://humanists.international/"
-}
+    [
+        'Learn from differences without losing your own values.',
+        'अपने मूल्यों को बनाए रखते हुए भिन्नताओं से सीखें।'
+    ]
 
 ];
 
-function renderReligions(){
+const calendars = [
 
-const query=$("religionSearch").value.toLowerCase().trim();
+    [
+        'Hindu Panchang',
+        'हिन्दू पंचांग',
+        'Diwali, Holi, Navaratri and daily Panchang.',
+        'दीपावली, होली, नवरात्रि और दैनिक पंचांग।',
+        'https://www.drikpanchang.com/'
+    ],
 
-const list=religions.filter(r=>
-(r.name+" "+r.description+" "+r.texts+" "+r.themes).toLowerCase().includes(query)
-);
+    [
+        'Buddhist observances',
+        'बौद्ध पर्व',
+        'Explore Vesak and Buddhist observances.',
+        'वेसाक और बौद्ध पर्वों को जानें।',
+        'https://www.timeanddate.com/holidays/'
+    ],
 
-$("religionGrid").innerHTML=list.length?list.map(r=>`
-
-<article class="card">
-
-<div class="religion-symbol" aria-hidden="true">${r.symbol}</div>
-
-<h3>${escapeHTML(r.name)}</h3>
-
-<p>${escapeHTML(r.description)}</p>
-
-<p><strong style="color:var(--goldlight)">Important Texts:</strong><br>${escapeHTML(r.texts)}</p>
-
-<p><strong style="color:var(--goldlight)">Selected Themes:</strong><br>${escapeHTML(r.themes)}</p>
-
-${externalLink(r.url,"Learn More")}
-
-</article>
-
-`).join(""):'<div class="card">No matching traditions. Try a different search.</div>';
-
-}
-
-$("religionSearch").addEventListener("input",renderReligions);
-
-$("resetReligions").onclick=()=>{
-$("religionSearch").value="";
-renderReligions();
-};
-
-renderReligions();
-
-document.querySelectorAll("[data-copy-prayer]").forEach(button=>{
-button.onclick=()=>{
-const card=button.closest(".card");
-copyText(card.querySelector("h3").textContent+"\n\n"+card.querySelector(".prayer-text").textContent.trim()+"\n\n4Gods.com");
-};
-});
-
-const library=[
-
-["The Bible","Christianity","Read biblical passages and explore translations.","https://www.biblegateway.com/","📖"],
-
-["Sefaria","Judaism","Explore Jewish sacred texts and traditional commentaries.","https://www.sefaria.org/","✡"],
-
-["The Quran","Islam","Read the Quran with available translations and recitations.","https://quran.com/","☪"],
-
-["Bhagavad Gita","Hinduism","Explore the Bhagavad Gita through the Gita Supersite.","https://www.gitasupersite.iitk.ac.in/","ॐ"],
-
-["SuttaCentral","Buddhism","Explore early Buddhist texts and translations.","https://suttacentral.net/","☸"],
-
-["Sikh Scriptures","Sikhism","Explore Sikh scripture and related educational resources.","https://www.sikhitothemax.org/","☬"],
-
-["Jain eLibrary","Jainism","Discover Jain literature and educational resources.","https://jainelibrary.org/","📚"],
-
-["Chinese Text Project","Chinese Philosophy","Explore classical Chinese philosophical and historical texts.","https://ctext.org/","☯"],
-
-["Baháʼí Reference Library","Baháʼí Faith","Read authoritative Baháʼí writings and reference materials.","https://www.bahai.org/library/","✦"],
-
-["Sacred Texts Archive","World Traditions","Explore religious, mythological and philosophical writings.","https://sacred-texts.com/","📜"],
-
-["Project Gutenberg","Public Domain Library","Discover freely available books, including spiritual and philosophical works.","https://www.gutenberg.org/","📚"],
-
-["Stanford Encyclopedia of Philosophy","Philosophy","Explore scholarly articles on philosophy, ethics and religion.","https://plato.stanford.edu/","🎓"]
+    [
+        'World religious holidays',
+        'विश्व धार्मिक अवकाश',
+        'Find holidays by country and year.',
+        'देश और वर्ष के अनुसार त्योहार खोजें।',
+        'https://www.timeanddate.com/holidays/'
+    ]
 
 ];
 
-function renderResourceCards(id,items){
+const $ = id => document.getElementById(id);
 
-$(id).innerHTML=items.map(([name,category,description,url,icon])=>`
+let lang = 'en';
 
-<article class="card">
+try {
 
-<div class="icon" aria-hidden="true">${icon}</div>
+    lang = localStorage.getItem('4gods-language') === 'hi'
+        ? 'hi'
+        : 'en';
 
-<h3>${escapeHTML(name)}</h3>
+} catch(e) {}
 
-<p style="color:var(--goldlight);font-size:.85em">${escapeHTML(category)}</p>
+let remaining = 300;
+let deadline = 0;
+let interval = null;
 
-<p>${escapeHTML(description)}</p>
+const t = (en, hi) => lang === 'hi' ? hi : en;
 
-${externalLink(url,"Explore Resource")}
+function render() {
 
-</article>
+    document.documentElement.lang = lang;
 
-`).join("");
+    $('language').value = lang;
+
+    document.querySelectorAll('[data-en]').forEach(e => {
+
+        e.textContent = e.dataset[lang];
+
+    });
+
+    $('search').placeholder = t(
+        'Search traditions, temples, scriptures…',
+        'परंपराएँ, मंदिर, धर्मग्रंथ खोजें…'
+    );
+
+    const now = new Date();
+
+    $('today').textContent = now.toLocaleDateString(
+        lang === 'hi' ? 'hi-IN' : 'en-IN',
+        {
+            dateStyle: 'full'
+        }
+    );
+
+    const day = Math.floor(
+        Date.UTC(
+            now.getFullYear(),
+            now.getMonth(),
+            now.getDate()
+        ) / 86400000
+    );
+
+    $('reflection').textContent =
+        reflections[day % reflections.length][
+            lang === 'hi' ? 1 : 0
+        ];
+
+    $('cards').replaceChildren();
+
+    topics.forEach(x => {
+
+        const a = document.createElement('article');
+
+        a.className = 'card';
+
+        a.dataset.search =
+            x.slice(0, 4).join(' ').toLowerCase();
+
+        const art = document.createElement('div');
+
+        art.className = 'art';
+
+        art.textContent = x[4];
+
+        art.setAttribute('aria-hidden', 'true');
+
+        a.append(art);
+
+        if (x[6]) {
+
+            const img = new Image();
+
+            img.alt = t(
+                x[0] + ' themed photograph',
+                x[1] + ' का चित्र'
+            );
+
+            img.loading = 'lazy';
+
+            img.onload = () => art.replaceWith(img);
+
+            img.src = x[6];
+
+        }
+
+        const c = document.createElement('div');
+
+        c.className = 'content';
+
+        const h = document.createElement('h3');
+
+        h.textContent = t(x[0], x[1]);
+
+        const p = document.createElement('p');
+
+        p.textContent = t(x[2], x[3]);
+
+        const link = document.createElement('a');
+
+        link.className = 'cta';
+
+        link.href = x[5];
+
+        link.target = '_blank';
+
+        link.rel = 'noopener noreferrer';
+
+        link.textContent = t(
+            'Explore resource ↗',
+            'संसाधन देखें ↗'
+        );
+
+        c.append(h, p, link);
+
+        a.append(c);
+
+        $('cards').append(a);
+
+    });
+
+    $('calendar').replaceChildren();
+
+    calendars.forEach(x => {
+
+        const a = document.createElement('article');
+
+        a.className = 'card content';
+
+        const h = document.createElement('h3');
+
+        h.textContent = t(x[0], x[1]);
+
+        const p = document.createElement('p');
+
+        p.textContent = t(x[2], x[3]);
+
+        const l = document.createElement('a');
+
+        l.href = x[4];
+
+        l.target = '_blank';
+
+        l.rel = 'noopener noreferrer';
+
+        l.textContent = t(
+            'Open calendar ↗',
+            'पंचांग खोलें ↗'
+        );
+
+        a.append(h, p, l);
+
+        $('calendar').append(a);
+
+    });
+
+    filter();
 
 }
 
-renderResourceCards("libraryGrid",library);
+function filter() {
 
-const guidance={
+    let n = 0;
 
-hope:["Finding Hope","Hope does not require certainty about the future. It can begin with recognizing one possibility, one supportive person or one meaningful action available to you today."],
+    const q = $('search').value.trim().toLowerCase();
 
-purpose:["Finding Purpose","Purpose may emerge through relationships, learning, service, creativity or faith. Consider what you value and how you can express those values in everyday life."],
+    document.querySelectorAll('#cards article').forEach(a => {
 
-forgiveness:["Forgiveness","Forgiveness means different things across traditions. For some, it is a spiritual practice; for others, a personal process. It does not require reconciliation, forgetting harm or abandoning boundaries."],
+        a.hidden = !a.dataset.search.includes(q);
 
-gratitude:["Gratitude","Gratitude invites us to notice what is meaningful without denying difficulty. Consider a person, experience or simple comfort that you appreciate today."],
+        if (!a.hidden) {
 
-loneliness:["Loneliness","Human connection is important. Consider contacting someone you trust, joining a community activity or exploring opportunities to volunteer. Small steps toward connection can be meaningful."],
+            n++;
 
-grief:["Grief and Loss","Grief has no universal timetable. Different traditions offer different ways to remember loved ones. Allow yourself space to remember, reflect and seek companionship or professional support when needed."],
+        }
 
-peace:["Inner Peace","Inner peace may involve accepting uncertainty, practicing patience and setting aside time for reflection. You do not need to resolve every difficulty before allowing yourself a quiet moment."],
+    });
 
-faith:["Questions of Faith","Questions about belief are part of many spiritual journeys. Explore trustworthy sources, listen to different perspectives and give yourself time to consider what you believe."],
+    $('empty').hidden = n > 0;
 
-kindness:["Compassion and Kindness","Compassion begins with recognizing the experiences of others. Consider one practical way to offer encouragement, assistance or understanding today."],
+}
 
-change:["Facing Change","Change can bring uncertainty as well as opportunity. Identify what remains important to you, what you can influence and one manageable action you can take."]
+$('search').addEventListener('input', filter);
+
+$('language').onchange = () => {
+
+    lang = $('language').value;
+
+    try {
+
+        localStorage.setItem('4gods-language', lang);
+
+    } catch(e) {}
+
+    render();
 
 };
 
-function renderGuidance(){
-const entry=guidance[$("guidanceTopic").value];
-$("guidanceTitle").textContent=entry[0];
-$("guidanceText").textContent=entry[1];
-}
+$('share').onclick = async () => {
 
-$("showGuidance").onclick=renderGuidance;
+    const text =
+        $('reflection').textContent + ' — 4Gods.com';
 
-$("guidanceTopic").onchange=renderGuidance;
+    try {
 
-renderGuidance();
+        if (navigator.share) {
 
-let audioContext=null;
+            await navigator.share({
 
-async function prepareAudio(){
-try{
-const AudioClass=window.AudioContext||window.webkitAudioContext;
-if(!AudioClass)return false;
-if(!audioContext)audioContext=new AudioClass();
-if(audioContext.state==="suspended")await audioContext.resume();
-return audioContext.state==="running";
-}catch(e){
-return false;
-}
-}
+                title: '4Gods.com',
 
-async function playChime(){
+                text,
 
-if(!await prepareAudio())return;
+                url: 'https://4gods.com/'
 
-try{
+            });
 
-const now=audioContext.currentTime;
+        } else {
 
-[523.25,659.25,783.99].forEach((frequency,i)=>{
+            await navigator.clipboard.writeText(
+                text + ' https://4gods.com/'
+            );
 
-const oscillator=audioContext.createOscillator();
+            $('status').textContent = t(
+                'Copied to clipboard.',
+                'कॉपी किया गया।'
+            );
 
-const gain=audioContext.createGain();
+        }
 
-oscillator.type="sine";
+    } catch(e) {
 
-oscillator.frequency.value=frequency;
+        $('status').textContent = t(
+            'Sharing unavailable. You can select and copy the reflection.',
+            'साझा करना उपलब्ध नहीं है। आप चिंतन कॉपी कर सकते हैं।'
+        );
 
-const start=now+i*.35;
-
-gain.gain.setValueAtTime(0,start);
-
-gain.gain.linearRampToValueAtTime(.12,start+.05);
-
-gain.gain.exponentialRampToValueAtTime(.001,start+1.1);
-
-oscillator.connect(gain);
-
-gain.connect(audioContext.destination);
-
-oscillator.start(start);
-
-oscillator.stop(start+1.2);
-
-});
-
-}catch(e){}
-
-}
-
-let alarm=readStore("alarm",null);
-
-let lastAlarm=readStore("lastAlarm","");
-
-function renderAlarm(){
-
-if(alarm&&alarm.time){
-
-$("alarmTime").value=alarm.time;
-
-$("alarmMessage").value=alarm.message;
-
-$("alarmStatus").textContent="Daily reminder active at "+alarm.time+" — "+alarm.message;
-
-}else{
-
-$("alarmStatus").textContent="No active reminder.";
-
-}
-
-}
-
-function showAlarm(message){
-
-$("alarmDialogMessage").textContent=message;
-
-openDialog($("alarmDialog"));
-
-playChime();
-
-}
-
-function updateClock(){
-
-const now=new Date();
-
-$("localClock").textContent=now.toLocaleTimeString("en-US");
-
-const current=String(now.getHours()).padStart(2,"0")+":"+String(now.getMinutes()).padStart(2,"0");
-
-if(alarm&&alarm.time===current){
-
-const key=localDate()+"_"+alarm.time;
-
-if(lastAlarm!==key){
-
-lastAlarm=key;
-
-saveStore("lastAlarm",key);
-
-showAlarm(alarm.message);
-
-}
-
-}
-
-}
-
-$("setAlarm").onclick=async()=>{
-
-if(!$("alarmTime").value){
-
-alert("Please choose a reminder time.");
-
-return;
-
-}
-
-await prepareAudio();
-
-alarm={
-time:$("alarmTime").value,
-message:$("alarmMessage").value
-};
-
-const saved=saveStore("alarm",alarm);
-
-renderAlarm();
-
-alert(saved?"Your daily spiritual reminder is active. Keep this website open.":"Reminder active for this visit only. Browser storage is unavailable.");
+    }
 
 };
 
-$("disableAlarm").onclick=()=>{
-alarm=null;
-saveStore("alarm",null);
-renderAlarm();
-};
+function display() {
 
-$("testAlarm").onclick=()=>showAlarm("This is a test of your spiritual reminder.");
+    $('clock').textContent =
 
-$("dismissAlarm").onclick=()=>closeDialog($("alarmDialog"));
+        String(Math.floor(remaining / 60))
+            .padStart(2, '0')
 
-renderAlarm();
+        + ':' +
 
-updateClock();
-
-setInterval(updateClock,1000);
-
-let breathingTimer=null;
-
-let breathingIn=false;
-
-function breathingStep(){
-
-breathingIn=!breathingIn;
-
-$("breathCircle").classList.toggle("expand",breathingIn);
-
-$("breathCircle").textContent=breathingIn?"Breathe In":"Breathe Out";
-
-$("breathStatus").textContent=breathingIn?
-"Inhale gently and comfortably.":
-"Exhale slowly and comfortably.";
+        String(remaining % 60)
+            .padStart(2, '0');
 
 }
 
-$("startBreathing").onclick=()=>{
+function stop() {
 
-if(breathingTimer)return;
+    clearInterval(interval);
 
-breathingIn=false;
-
-breathingStep();
-
-breathingTimer=setInterval(breathingStep,4000);
-
-};
-
-$("stopBreathing").onclick=()=>{
-
-clearInterval(breathingTimer);
-
-breathingTimer=null;
-
-$("breathCircle").classList.remove("expand");
-
-$("breathCircle").textContent="Ready";
-
-$("breathStatus").textContent="Breathing exercise stopped.";
-
-};
-
-let meditationInterval=null;
-
-let meditationEnd=0;
-
-function displayMeditation(seconds){
-
-seconds=Math.max(0,seconds);
-
-const minutes=Math.floor(seconds/60);
-
-const remaining=seconds%60;
-
-$("meditationTimer").textContent=String(minutes).padStart(2,"0")+":"+String(remaining).padStart(2,"0");
+    interval = null;
 
 }
 
-function resetMeditation(){
+function tick() {
 
-clearInterval(meditationInterval);
+    remaining = Math.max(
+        0,
+        Math.ceil((deadline - Date.now()) / 1000)
+    );
 
-meditationInterval=null;
+    display();
 
-displayMeditation(Number($("meditationMinutes").value)*60);
+    if (!remaining) {
 
-$("meditationStatus").textContent="Find a comfortable, quiet place.";
+        stop();
 
-}
+        $('timerstatus').textContent = t(
+            'Your meditation is complete.',
+            'आपका ध्यान पूरा हुआ।'
+        );
 
-$("meditationMinutes").onchange=resetMeditation;
-
-$("startMeditation").onclick=async()=>{
-
-if(meditationInterval)return;
-
-await prepareAudio();
-
-meditationEnd=Date.now()+Number($("meditationMinutes").value)*60000;
-
-$("meditationStatus").textContent="Your quiet reflection time has begun.";
-
-meditationInterval=setInterval(()=>{
-
-const seconds=Math.max(0,Math.ceil((meditationEnd-Date.now())/1000));
-
-displayMeditation(seconds);
-
-if(seconds===0){
-
-clearInterval(meditationInterval);
-
-meditationInterval=null;
-
-$("meditationStatus").textContent="Your meditation is complete. Thank you for taking this time.";
-
-playChime();
+    }
 
 }
 
-},250);
+$('start').onclick = () => {
+
+    if (interval) return;
+
+    if (!remaining) {
+
+        remaining = Number($('duration').value);
+
+    }
+
+    deadline = Date.now() + remaining * 1000;
+
+    interval = setInterval(tick, 200);
+
+    $('timerstatus').textContent = '';
+
+    display();
 
 };
 
-$("stopMeditation").onclick=resetMeditation;
+$('pause').onclick = () => {
 
-resetMeditation();
+    if (interval) {
 
-let gratitude=readStore("gratitude",[]);
+        tick();
 
-let prayers=readStore("prayers",[]);
+        stop();
 
-let memorials=readStore("memorials",[]);
-
-if(!Array.isArray(gratitude))gratitude=[];
-
-if(!Array.isArray(prayers))prayers=[];
-
-if(!Array.isArray(memorials))memorials=[];
-
-function makeEntry(title,text){
-
-return {
-id:Date.now().toString(36)+Math.random().toString(36).slice(2),
-title,
-text,
-date:new Date().toLocaleString()
-};
-
-}
-
-function renderEntries(id,entries,type){
-
-$(id).innerHTML=entries.length?entries.map(entry=>`
-
-<div class="saved-entry">
-
-${type==="memorials"?'<div class="candle">🕯️</div>':""}
-
-<h3>${escapeHTML(entry.title)}</h3>
-
-<small>${escapeHTML(entry.date)}</small>
-
-<p>${escapeHTML(entry.text)}</p>
-
-<button class="btn small outline" data-delete-type="${type}" data-delete-id="${escapeHTML(entry.id)}">Remove</button>
-
-</div>
-
-`).join(""):'<p class="muted">Nothing saved yet.</p>';
-
-}
-
-function renderAllEntries(){
-
-renderEntries("gratitudeList",gratitude,"gratitude");
-
-renderEntries("prayerList",prayers,"prayers");
-
-renderEntries("memorialList",memorials,"memorials");
-
-}
-
-function persistEntries(type,entries){
-
-if(!saveStore(type,entries)){
-
-alert("Browser storage is unavailable. Your entry will remain during this visit only.");
-
-}
-
-renderAllEntries();
-
-}
-
-$("gratitudeForm").onsubmit=event=>{
-
-event.preventDefault();
-
-const title=$("gratitudeTitle").value.trim();
-
-const text=$("gratitudeText").value.trim();
-
-if(!title||!text)return;
-
-gratitude.unshift(makeEntry(title,text));
-
-persistEntries("gratitude",gratitude);
-
-event.target.reset();
+    }
 
 };
 
-$("prayerForm").onsubmit=event=>{
+function reset() {
 
-event.preventDefault();
+    stop();
 
-const title=$("prayerTitle").value.trim();
+    remaining = Number($('duration').value);
 
-const text=$("prayerText").value.trim();
+    $('timerstatus').textContent = '';
 
-if(!title||!text)return;
-
-prayers.unshift(makeEntry(title,text));
-
-persistEntries("prayers",prayers);
-
-event.target.reset();
-
-};
-
-$("memorialForm").onsubmit=event=>{
-
-event.preventDefault();
-
-const title=$("memorialName").value.trim();
-
-const text=$("memorialMessage").value.trim();
-
-if(!title||!text)return;
-
-memorials.unshift(makeEntry(title,text));
-
-persistEntries("memorials",memorials);
-
-event.target.reset();
-
-};
-
-$("saveReflection").onclick=()=>{
-
-gratitude.unshift(makeEntry($("guidanceTitle").textContent,$("guidanceText").textContent));
-
-persistEntries("gratitude",gratitude);
-
-alert("Reflection added to your gratitude journal.");
-
-};
-
-document.addEventListener("click",event=>{
-
-const button=event.target.closest("[data-delete-type]");
-
-if(!button)return;
-
-const type=button.dataset.deleteType;
-
-const id=button.dataset.deleteId;
-
-if(type==="gratitude"){
-
-gratitude=gratitude.filter(entry=>entry.id!==id);
-
-persistEntries(type,gratitude);
+    display();
 
 }
 
-if(type==="prayers"){
+$('reset').onclick = reset;
 
-prayers=prayers.filter(entry=>entry.id!==id);
+$('duration').onchange = reset;
 
-persistEntries(type,prayers);
+$('year').textContent = new Date().getFullYear();
 
-}
+render();
 
-if(type==="memorials"){
+display();
 
-memorials=memorials.filter(entry=>entry.id!==id);
+setInterval(() => {
 
-persistEntries(type,memorials);
+    const now = new Date();
 
-}
+    if (now.toDateString() !== lastDate) {
 
-});
+        lastDate = now.toDateString();
 
-function entriesText(title,entries){
+        render();
 
-return title+"\n\n"+entries.map(entry=>
+    }
 
-entry.title+"\n"+entry.date+"\n"+entry.text
+}, 60000);
 
-).join("\n\n--------------------\n\n")+"\n\n4Gods.com";
-
-}
-
-$("copyGratitude").onclick=()=>copyText(entriesText("MY GRATITUDE JOURNAL",gratitude));
-
-$("copyPrayers").onclick=()=>copyText(entriesText("MY PERSONAL PRAYERS",prayers));
-
-$("clearGratitude").onclick=()=>{
-
-if(gratitude.length&&confirm("Delete all saved gratitude journal entries?")){
-
-gratitude=[];
-
-persistEntries("gratitude",gratitude);
-
-}
-
-};
-
-$("clearPrayers").onclick=()=>{
-
-if(prayers.length&&confirm("Delete all saved prayers?")){
-
-prayers=[];
-
-persistEntries("prayers",prayers);
-
-}
-
-};
-
-$("clearMemorials").onclick=()=>{
-
-if(memorials.length&&confirm("Delete all saved memorials?")){
-
-memorials=[];
-
-persistEntries("memorials",memorials);
-
-}
-
-};
-
-renderAllEntries();
-
-$("worshipForm").onsubmit=event=>{
-
-event.preventDefault();
-
-const type=$("worshipType").value;
-
-const location=$("worshipLocation").value.trim()||"near me";
-
-const url="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(type+" "+location);
-
-window.open(url,"_blank","noopener,noreferrer");
-
-};
-
-const holidays=[
-
-["Christmas","Christianity","Celebrates the birth of Jesus Christ. Dates and customs vary among Christian traditions.","🎄"],
-
-["Easter","Christianity","Commemorates the resurrection of Jesus Christ.","✝"],
-
-["Passover","Judaism","Commemorates the Exodus and liberation of the Israelites from slavery.","✡"],
-
-["Rosh Hashanah","Judaism","The Jewish New Year and a period of reflection.","🍎"],
-
-["Yom Kippur","Judaism","The Day of Atonement.","🕊️"],
-
-["Hanukkah","Judaism","The Festival of Lights commemorating the rededication of the Temple.","🕎"],
-
-["Ramadan","Islam","A sacred month of fasting, prayer and spiritual reflection.","☪"],
-
-["Eid al-Fitr","Islam","Celebrates the conclusion of Ramadan.","🌙"],
-
-["Eid al-Adha","Islam","An observance associated with devotion, sacrifice and generosity.","☪"],
-
-["Diwali","Hinduism and Other Traditions","A festival of lights celebrated in different ways by several religious communities.","🪔"],
-
-["Holi","Hinduism","A colorful spring festival with diverse religious and cultural traditions.","🌈"],
-
-["Vesak","Buddhism","Commemorates significant events in the life of the Buddha.","☸"],
-
-["Vaisakhi","Sikhism","An important observance associated with the formation of the Khalsa.","☬"],
-
-["Mahavir Jayanti","Jainism","Celebrates the birth of Mahavira.","✧"],
-
-["Naw-Rúz","Baháʼí Faith","The Baháʼí New Year.","🌷"],
-
-["International Day of Peace","Global Observance","A United Nations observance held on September 21.","🕊️"]
-
-];
-
-$("calendarGrid").innerHTML=holidays.map(([name,tradition,description,icon])=>`
-
-<article class="card">
-
-<div class="icon">${icon}</div>
-
-<h3>${escapeHTML(name)}</h3>
-
-<p style="color:var(--goldlight)">${escapeHTML(tradition)}</p>
-
-<p>${escapeHTML(description)}</p>
-
-${externalLink(searchURL(name+" "+new Date().getFullYear()+" religious observance dates"),"Find Current Dates","btn small")}
-
-</article>
-
-`).join("");
-
-const music=[
-
-["Christian Worship Music","Christianity","Explore publicly available Christian worship music.",youtubeURL("Christian worship music"),"🎵"],
-
-["Gregorian Chant","Christian Tradition","Discover traditional liturgical chant.",youtubeURL("Gregorian chant monastery"),"🎼"],
-
-["Jewish Sacred Music","Judaism","Explore Jewish devotional and liturgical music.",youtubeURL("Jewish sacred liturgical music"),"✡"],
-
-["Quran Recitations","Islam","Listen to publicly available Quran recitations.",youtubeURL("Quran recitation"),"☪"],
-
-["Hindu Bhajans","Hinduism","Explore devotional songs and spiritual music.",youtubeURL("Hindu devotional bhajans"),"ॐ"],
-
-["Buddhist Chanting","Buddhism","Discover traditional Buddhist chanting.",youtubeURL("traditional Buddhist chanting"),"☸"],
-
-["Sikh Kirtan","Sikhism","Explore devotional singing from Sikh traditions.",youtubeURL("Sikh Gurbani Kirtan"),"☬"],
-
-["Peaceful Instrumental Music","Reflection","Find quiet instrumental music for personal reflection.",youtubeURL("peaceful instrumental meditation music"),"🎹"],
-
-["Sounds of Nature","Relaxation","Discover ocean, rain and forest sounds.",youtubeURL("peaceful nature sounds ocean forest rain"),"🌿"]
-
-];
-
-renderResourceCards("musicGrid",music);
-
-const broadcasts=[
-
-["Vatican Media","Catholic Christianity","Official Vatican video and broadcast resources.","https://www.vaticannews.va/en.html","✝"],
-
-["Christian Worship Services","Christianity","Find public Christian worship broadcasts.",youtubeURL("Christian church worship service live"),"⛪"],
-
-["Jewish Worship Resources","Judaism","Find public synagogue services and educational broadcasts.",youtubeURL("synagogue Shabbat service live"),"✡"],
-
-["Islamic Religious Teachings","Islam","Explore public lectures and religious broadcasts.",youtubeURL("Islamic religious educational lectures"),"☪"],
-
-["Hindu Temple Broadcasts","Hinduism","Find publicly available temple broadcasts and devotional programs.",youtubeURL("Hindu temple live darshan"),"ॐ"],
-
-["Buddhist Teachings","Buddhism","Discover public Buddhist teachings and meditation resources.","https://www.dalailama.com/","☸"],
-
-["Sikh Religious Broadcasts","Sikhism","Explore publicly available Sikh devotional broadcasts.",youtubeURL("Sikh gurdwara live kirtan"),"☬"],
-
-["Interfaith America","Interfaith Education","Explore interfaith cooperation and educational initiatives.","https://www.interfaithamerica.org/","🌎"]
-
-];
-
-renderResourceCards("broadcastGrid",broadcasts);
-
-const kindnessIdeas=[
-
-"Send a thoughtful message to someone you have not spoken with recently.",
-
-"Thank someone who has made a positive difference in your life.",
-
-"Offer to help a neighbor with a manageable task.",
-
-"Donate an item in good condition to an established charity.",
-
-"Give someone your full attention while they speak.",
-
-"Write an encouraging note to someone facing a difficult time.",
-
-"Pick up litter in a safe public area.",
-
-"Learn something respectful about a religious tradition different from your own.",
-
-"Offer a sincere compliment without expecting anything in return.",
-
-"Call a friend or relative who may appreciate companionship.",
-
-"Support a local food bank if you are able.",
-
-"Volunteer some of your time to a worthwhile cause.",
-
-"Practice patience with someone who is having a difficult day.",
-
-"Share a helpful resource with someone who could benefit from it.",
-
-"Express appreciation to someone whose work is often overlooked.",
-
-"Make an effort to include someone who might feel left out.",
-
-"Offer encouragement to someone pursuing a personal goal.",
-
-"Choose to respond respectfully during a disagreement.",
-
-"Do something helpful without seeking recognition.",
-
-"Take time to appreciate and care for the natural environment.",
-
-"Thank a teacher, mentor or community volunteer.",
-
-"Help someone learn a skill you already understand.",
-
-"Offer to carry out an appropriate errand for someone who needs help.",
-
-"Give someone the opportunity to share their story.",
-
-"Research a volunteer opportunity that matches your abilities.",
-
-"Share a positive memory with someone who matters to you.",
-
-"Be generous with your patience and understanding today.",
-
-"Write down three ways you can contribute to your community.",
-
-"Make someone feel welcome in a conversation.",
-
-"Find one practical way to make the world a little kinder today."
-
-];
-
-let kindnessIndex=dayNumber()%kindnessIdeas.length;
-
-let completedKindness=readStore("kindnessCompleted",[]);
-
-if(!Array.isArray(completedKindness))completedKindness=[];
-
-function kindnessKey(){
-
-return localDate()+"_"+kindnessIndex;
-
-}
-
-function renderKindness(){
-
-$("kindnessChallenge").textContent=kindnessIdeas[kindnessIndex];
-
-$("kindnessCount").textContent=completedKindness.length;
-
-const completed=completedKindness.includes(kindnessKey());
-
-$("completeKindness").disabled=completed;
-
-$("completeKindness").textContent=completed?"✓ Completed Today":"I Completed This Today";
-
-$("kindnessStatus").textContent=completed?"Thank you for bringing more kindness into the world.":"";
-
-}
-
-$("newKindness").onclick=()=>{
-
-kindnessIndex=(kindnessIndex+1)%kindnessIdeas.length;
-
-renderKindness();
-
-};
-
-$("completeKindness").onclick=()=>{
-
-const key=kindnessKey();
-
-if(!completedKindness.includes(key)){
-
-completedKindness.push(key);
-
-if(!saveStore("kindnessCompleted",completedKindness)){
-
-alert("Challenge recorded for this visit only. Browser storage is unavailable.");
-
-}
-
-renderKindness();
-
-}
-
-};
-
-renderKindness();
-
-const charities=[
-
-["St. Jude Children's Research Hospital","Children's Health","Research and treatment for childhood cancer and other life-threatening diseases.","https://www.stjude.org/","❤️"],
-
-["American Red Cross","Humanitarian Assistance","Disaster relief, emergency assistance and humanitarian services.","https://www.redcross.org/","🤝"],
-
-["Doctors Without Borders","International Medical Aid","Medical humanitarian assistance in communities facing crises.","https://www.doctorswithoutborders.org/","🩺"],
-
-["UNICEF","Children and Families","Programs supporting children's health, education and protection.","https://www.unicef.org/","🌎"],
-
-["Feeding America","Hunger Relief","A network of food banks and hunger-relief organizations.","https://www.feedingamerica.org/","🍎"],
-
-["Habitat for Humanity","Housing","Programs helping communities improve access to housing.","https://www.habitat.org/","🏠"],
-
-["World Central Kitchen","Food Assistance","Meal assistance in communities affected by humanitarian crises.","https://wck.org/","🍲"],
-
-["The Salvation Army","Community Assistance","Social services, emergency assistance and community programs.","https://www.salvationarmyusa.org/","🤍"],
-
-["International Rescue Committee","Humanitarian Relief","Assistance for people affected by conflict and displacement.","https://www.rescue.org/","🕊️"],
-
-["United Way","Community Support","Community programs supporting education, financial stability and health.","https://www.unitedway.org/","🤝"],
-
-["VolunteerMatch","Volunteer Opportunities","Explore volunteer opportunities and nonprofit organizations.","https://www.volunteermatch.org/","🌱"],
-
-["Charity Navigator","Charity Research","Research nonprofit organizations and charitable giving information.","https://www.charitynavigator.org/","🔎"]
-
-];
-
-renderResourceCards("charityGrid",charities);
-
-const legal={
-
-privacy:`
-
-<h2>Privacy Policy</h2>
-
-<p>4Gods.com is an independent educational and inspirational website. No registration is required.</p>
-
-<h3>Local Browser Storage</h3>
-
-<p>Journal entries, prayers, memorials, spiritual reminders, completed kindness challenges and accessibility preferences may be stored locally in your browser.</p>
-
-<p>These features do not intentionally transmit your entries to a 4Gods.com database. Local storage is not encrypted by this website and may be accessible to other people using the same browser or device.</p>
-
-<h3>External Services</h3>
-
-<p>External images, hosting services and links may involve third-party providers that receive technical information such as IP addresses and browser information.</p>
-
-<p>External websites are governed by their respective privacy policies.</p>
-
-<h3>Email</h3>
-
-<p>If you contact 4Gods.com by email, information you provide may be used to respond to your inquiry.</p>
-
-<h3>Delete Local Information</h3>
-
-<p>You may remove locally stored 4Gods.com information using the following button.</p>
-
-<button class="btn outline" id="clearLocalData">Delete My Local 4Gods Data</button>
-
-<p style="margin-top:20px">Privacy inquiries: <a href="mailto:${email}">${email}</a></p>
-
-`,
-
-terms:`
-
-<h2>Terms of Use</h2>
-
-<p>4Gods.com provides general educational, inspirational and spiritual resources.</p>
-
-<p>Use of this website is voluntary. Visitors are encouraged to treat all religious traditions and individual beliefs respectfully.</p>
-
-<p>Information may be incomplete, inaccurate or subject to different interpretations.</p>
-
-<p>External links are provided for informational convenience and do not establish endorsements, affiliations or partnerships.</p>
-
-<p>Personal journals and reminders are browser-based tools. Their continued availability and data retention are not guaranteed.</p>
-
-<p>Visitors are responsible for maintaining copies of important personal entries.</p>
-
-<p>To the extent permitted by applicable law, website information and tools are provided without warranties of uninterrupted availability, completeness or suitability for a particular purpose.</p>
-
-`,
-
-disclaimer:`
-
-<h2>Independent Website Disclaimer</h2>
-
-<p>4Gods.com is an independent educational and inspirational website. It is not a church, religious authority, counseling service or charitable organization.</p>
-
-<h3>Religious Information</h3>
-
-<p>Religious summaries are general educational introductions. Individual beliefs, denominations, communities and interpretations may differ substantially.</p>
-
-<p>The website does not claim that any particular religion is superior to another or that different traditions are identical.</p>
-
-<h3>Spiritual Guidance</h3>
-
-<p>Reflections and prayers provided by this website are original general-purpose writings. They are not presented as divine revelations, authenticated sacred scripture or professional advice.</p>
-
-<p>Spiritual resources are not a substitute for medical, psychological, legal or other qualified professional assistance.</p>
-
-<h3>External Content</h3>
-
-<p>Third-party broadcasts, music, sacred texts, images, names and trademarks belong to their respective rights holders.</p>
-
-<p>4Gods.com links to external resources and does not claim ownership of their content.</p>
-
-<h3>Charitable Organizations</h3>
-
-<p>4Gods.com does not receive or process donations on behalf of the listed organizations. Verify organizations and donation arrangements independently.</p>
-
-<h3>Corrections</h3>
-
-<p>For corrections, copyright concerns or other inquiries, contact <a href="mailto:${email}">${email}</a>.</p>
-
-`,
-
-accessibility:`
-
-<h2>Accessibility</h2>
-
-<p>4Gods.com aims to provide an accessible and welcoming experience for visitors.</p>
-
-<p>Available features include larger text controls, high-contrast settings, keyboard navigation, visible focus indicators, labeled forms, responsive layouts and skip-to-content navigation.</p>
-
-<p>Visitors who prefer reduced motion may use their device accessibility settings.</p>
-
-<p>Third-party websites and media players may provide different accessibility features.</p>
-
-<p>For accessibility assistance or suggestions, contact <a href="mailto:${email}">${email}</a>.</p>
-
-`
-
-};
-
-document.querySelectorAll("[data-legal]").forEach(link=>{
-
-link.onclick=event=>{
-
-event.preventDefault();
-
-$("legalContent").innerHTML=legal[link.dataset.legal];
-
-openDialog($("legalDialog"));
-
-const clearButton=$("clearLocalData");
-
-if(clearButton){
-
-clearButton.onclick=()=>{
-
-if(!confirm("Delete all locally saved 4Gods.com prayers, journals, reminders, memorials and preferences?"))return;
-
-try{
-
-Object.keys(localStorage).filter(key=>key.startsWith("4gods_")).forEach(key=>localStorage.removeItem(key));
-
-location.reload();
-
-}catch(e){
-
-alert("Unable to clear browser storage.");
-
-}
-
-};
-
-}
-
-};
-
-});
-
-$("closeDialog").onclick=()=>closeDialog($("legalDialog"));
-
-let currentDay=localDate();
-
-setInterval(()=>{
-
-const today=localDate();
-
-if(today!==currentDay){
-
-currentDay=today;
-
-quoteIndex=dayNumber()%quotes.length;
-
-kindnessIndex=dayNumber()%kindnessIdeas.length;
-
-$("todayDate").textContent=new Date().toLocaleDateString("en-US",{
-
-weekday:"long",
-
-month:"long",
-
-day:"numeric",
-
-year:"numeric"
-
-});
-
-renderQuote();
-
-renderKindness();
-
-}
-
-},60000);
+let lastDate = new Date().toDateString();
 
 </script>
 
